@@ -1,0 +1,36 @@
+{
+  "name": "Grimmic",
+  "identifier": "com.daffydabz.grimmic.source",
+  "subtitle": "E-reader and on-device audiobook",
+  "website": "https://daffysmods.com/builds/grimmic-mobile/",
+  "iconURL": "https://raw.githubusercontent.com/DaffyDabz/grimmic-mobile/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+  "apps": [
+    {
+      "name": "Grimmic",
+      "bundleIdentifier": "com.daffydabz.grimmic",
+      "developerName": "DaffyDabz",
+      "subtitle": "Read your books, or have them read to you",
+      "localizedDescription": "An e-reader and an audiobook in one. Read your ebooks page by page with your own font, size, spacing and colours, or have the book read aloud with neural voices running entirely on the phone, lighting up each sentence and word as it is spoken. It also has a comic viewer. Free and open source (GPL-3.0).",
+      "iconURL": "https://raw.githubusercontent.com/DaffyDabz/grimmic-mobile/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "7C4DFF",
+      "category": "utilities",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "buildVersion": "4",
+          "date": "2026-11-29",
+          "localizedDescription": "First public release.",
+          "downloadURL": "https://github.com/DaffyDabz/grimmic-mobile/releases/download/v0.3.0/Grimmic.ipa",
+          "size": 95942180,
+          "sha256": "60b04a3397c58186ba0fc8f5ec8ec03e1826f9b99e8abe4597272db193504f0c",
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

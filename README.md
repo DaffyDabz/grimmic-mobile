@@ -28,16 +28,18 @@ Updates install the same way, over the old version, and keep your books.
 
 **iPhone and iPad (iOS 16 or newer)**
 
-Apple only lets apps in through the App Store, so for now Grimmic is installed with a free sideloading tool and your
-own Apple ID. You need a computer once.
+Apple only lets apps in through the App Store, so Grimmic goes on with **SideStore**, a free app store that installs
+and re-signs apps with your own Apple ID, on the phone itself. Setting SideStore up needs a computer **once**
+(Apple requires every iPhone to be paired once); after that there is no cable and no computer.
 
-1. Download [Grimmic.ipa](https://github.com/DaffyDabz/grimmic-mobile/releases/latest/download/Grimmic.ipa).
-2. Install it with [Sideloadly](https://sideloadly.io/) (Windows or Mac, over the cable) or
-   [SideStore](https://sidestore.io/) (set up once with a computer, then it re-signs on the phone by itself).
-3. On the iPhone: Settings > General > VPN & Device Management > your Apple ID > **Trust**. On iOS 16 and newer also
-   turn on Settings > Privacy & Security > **Developer Mode**.
+1. Set up SideStore once: follow <https://sidestore.io/> (Windows, Mac or Linux, about 10 minutes).
+2. On the iPhone, open the Grimmic page and tap **Install with SideStore**, or tap **Add Grimmic to SideStore** to
+   also get updates in SideStore (source: `https://raw.githubusercontent.com/DaffyDabz/grimmic-mobile/main/sidestore/source.json`).
+3. Turn on Settings > Privacy & Security > **Developer Mode** if iOS asks.
 
-With a free Apple ID the app must be re-signed every 7 days (SideStore does this on the phone); your library is kept.
+A free Apple ID signs apps for 7 days; SideStore renews Grimmic on the phone in the background, and your library is
+kept. No SideStore? [Sideloadly](https://sideloadly.io/) on a computer installs
+[Grimmic.ipa](https://github.com/DaffyDabz/grimmic-mobile/releases/latest/download/Grimmic.ipa) over the cable instead.
 
 
 ## Contents
@@ -305,12 +307,14 @@ release key) and `Grimmic.ipa` (unsigned, from the "iOS build check" workflow, f
 - [ ] Non-English voices, which need the espeak-ng pronunciation data this build leaves out
 - [ ] Kokoro fast enough to read live on a mid-range tablet (it renders slower than real time there, so Piper is the default)
 - [ ] Sync reading positions with the desktop app
-- [ ] iPhone without a computer: TestFlight (needs a paid Apple developer account), so it installs from a link with no 7-day re-sign
+- [ ] Update `sidestore/source.json` with each release, so SideStore offers the new version on the phone
 - [ ] Google Play listing
 - [ ] New Library screenshots showing free Project Gutenberg books
 
 ## Recent changes
 
+- 2026-11-29 iPhone installs from the phone: a SideStore source (`sidestore/source.json`) and Install with SideStore
+  links on the download page; a computer is needed only once, to set SideStore up
 - 2026-11-29 Public, under GPL-3.0. First release: Android APK signed with a real release key, and an iPhone
   `.ipa` for sideloading; download page at daffysmods.com
 - 2026-11-22 A book that begins straight on its first chapter now opens on that chapter, not the second; build id
