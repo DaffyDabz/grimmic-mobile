@@ -150,6 +150,34 @@ jobs:
 
       - run: flutter pub get
 
+      # 2026-11-30: download.onnxruntime.ai serves a certificate for another
+      # name, so Xcode refuses to fetch onnxruntime_extensions (which Grimmic
+      # does not even use) and the whole build stops. Fetch it anyway, check it
+      # against the SHA-256 the package pins (so a bad copy still fails), and
+      # point a local copy of the package at it. Drop this step once the site
+      # is fixed.
+      - name: Work around download.onnxruntime.ai's broken certificate
+        shell: bash
+        run: |
+          set -euo pipefail
+          URL=https://download.onnxruntime.ai/pod-archive-onnxruntime-extensions-c-0.13.0.zip
+          SUM=346522d1171d4c99cb0908fa8e4e9330a4a6aad39cd83ce36eb654437b33e6b5
+          if curl -sfI "$URL" >/dev/null; then echo "certificate is fine again, nothing to do"; exit 0; fi
+          # the folder name is the package's identity, so it must match the remote one
+          ORT="$RUNNER_TEMP/onnxruntime-swift-package-manager"
+          git clone -q --depth 1 -b 1.23.1 https://github.com/masicai/onnxruntime-swift-package-manager "$ORT"
+          curl -skL -o "$ORT/ext.zip" "$URL"
+          echo "$SUM  $ORT/ext.zip" | shasum -a 256 -c
+          (cd "$ORT" && unzip -q ext.zip -d ext)
+          XCF=$(cd "$ORT" && find ext -maxdepth 3 -name '*.xcframework' | head -1)
+          echo "xcframework: $XCF"
+          perl -0pi -e "s#url: \"\Q$URL\E\",\s*//[^\n]*\n\s*checksum: \"$SUM\"#path: \"$XCF\"#" "$ORT/Package.swift"
+          grep -n "path: \"$XCF\"" "$ORT/Package.swift"
+          PLUG=$(find "${PUB_CACHE:-$HOME/.pub-cache}" "$HOME/.pub-cache" -path '*flutter_onnxruntime-*/ios/flutter_onnxruntime/Package.swift' 2>/dev/null | head -1 || true)
+          echo "plugin: $PLUG"
+          perl -pi -e "s#\.package\(url: \"https://github.com/masicai/onnxruntime-swift-package-manager\", exact: \"1\.23\.1\"\)#.package(path: \"$ORT\")#" "$PLUG"
+          grep -n "package(path" "$PLUG"
+
       # --no-codesign is the whole point: no Apple account, no
       # certificates, no provisioning profile. It compiles and links, and
       # stops short of producing something installable.
