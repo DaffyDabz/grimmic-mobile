@@ -28,7 +28,7 @@ on:
 jobs:
   espeak:
     name: 1. Does espeak-ng compile for iOS?
-    runs-on: macos-14        # Apple Silicon runner
+    runs-on: macos-15        # Apple Silicon runner
     steps:
       - uses: actions/checkout@v4
         with:
@@ -133,7 +133,7 @@ jobs:
 
   app:
     name: 2. Does the Flutter app compile for iOS?
-    runs-on: macos-14
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
         with:
