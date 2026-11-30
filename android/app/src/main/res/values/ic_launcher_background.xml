@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The mimic sits on parchment, the same stock as the Paper theme.
+
+         This was transparent for a while, on the idea that the mimic should
+         float. It cannot: a launcher fills the icon's mask whatever the
+         background layer says, so "transparent" arrives as a flat black
+         tile — and dropping the adaptive icon entirely is worse, because
+         then the system plates the bitmap on white and shrinks it. The
+         ground is not optional, so it may as well be chosen. -->
+    <color name="ic_launcher_background">#EFE9DD</color>
+</resources>

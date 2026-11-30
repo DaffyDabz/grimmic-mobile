@@ -1,0 +1,135 @@
+name: grimmic
+description: "Grimmic — the audiobook that reads itself."
+publish_to: 'none'
+# Kept in step with lib/core/version.dart and the desktop's
+# reader/version.py — the build string shown in Options is the one used to
+# check two devices are running the same thing, and it is worthless if the
+# package underneath it disagrees. The +N is Android's versionCode, which
+# must only ever increase.
+version: 0.3.0+4
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # reading books
+  archive: ^4.0.2          # epub is a zip
+  html: ^0.15.5            # epub chapters are xhtml
+  path: ^1.9.0
+  path_provider: ^2.1.5    # app documents dir
+
+  # narration
+  flutter_tts: ^4.2.0      # system voices; word-range callbacks on iOS
+  audio_session: ^0.1.25   # background audio + interruption handling
+  just_audio: ^0.9.42      # plays the WAV Kokoro synthesises
+
+  # Mimic mode scrolls a whole novel; it must be able to jump to a
+  # paragraph by index without having built the ones before it.
+  scrollable_positioned_list: ^0.3.8
+
+  # adding books
+  file_picker: ^8.1.7
+
+  # discover
+  http: ^1.2.2
+
+  # checking the downloaded voice model is intact
+  crypto: ^3.0.6
+
+  # runs kokoro-v1.0.onnx on the device
+  flutter_onnxruntime: ^1.8.3
+
+  # espeak-ng, wrapped for FFI. Kept in its own package on purpose: it is
+  # GPLv3, so it has to be removable in one line if this is ever published
+  # somewhere that cannot accept that.
+  espeak_ffi:
+    path: packages/espeak_ffi
+  just_audio_background: ^0.0.1-beta.17
+  wakelock_plus: ^1.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  yaml: ^3.1.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # The alphabet, baked in: one gzipped chunk per letter, 55,012 books in
+    # 1.4 MB. Gutendex cannot sort or filter alphabetically at all, so an
+    # A-Z browser has to carry its own index. Rebuild with
+    # `python tool/gen_az_index.py` before a release.
+    - assets/catalog/az/
+    # The Kokoro voice the desktop uses, cut down to the single voice the
+    # phone ships: 510 x 256 float32 style vectors (510 KB, not the 28 MB
+    # bank), plus the phoneme->token table the model was trained with.
+    - assets/tts/bm_lewis.bin
+    - assets/tts/vocab.json
+    - assets/tts/piper-voices.json
+    # which of libritts_r's 904 narrators are male: measured, not published
+    - assets/tts/libritts_r-speakers.txt
+    # The one voice that ships ready to read: 79 MB, unpacked into the
+    # voice folder on first run. Every other voice is a download, because
+    # they are 60-110 MB each and nobody wants 173 of them.
+    - assets/tts/voices/en_US-libritts_r-medium.onnx
+    - assets/tts/voices/en_US-libritts_r-medium.onnx.json
+    # espeak-ng's tables, cut from 18 MB to the 829 KB British English
+    # needs, and proved to phonemize identically on all 15 fixtures
+    - assets/tts/espeak-data/espeak-ng-data/
+    - assets/tts/espeak-data/espeak-ng-data/lang/gmw/
+    # the font licences, shown on the app's own licences page
+    - assets/fonts/OFL-crimsontext.txt
+    - assets/fonts/OFL-ptserif.txt
+    - assets/fonts/OFL-cardo.txt
+    - assets/fonts/OFL-spectral.txt
+
+  # Reading faces are BUNDLED, not named and hoped for.
+  #
+  # The picker used to list Palatino, Baskerville, Iowan Old Style and
+  # Hoefler Text — Apple faces, none of which exist on Android — so most of
+  # the chips silently did nothing. These four ship with the app, so a
+  # chosen face is the same face on every device, and each has a real
+  # italic and a real bold rather than a slanted, smeared imitation.
+  fonts:
+    - family: Crimson
+      fonts:
+        - asset: assets/fonts/CrimsonText-Regular.ttf
+        - asset: assets/fonts/CrimsonText-Italic.ttf
+          style: italic
+        - asset: assets/fonts/CrimsonText-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/CrimsonText-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: Spectral
+      fonts:
+        - asset: assets/fonts/Spectral-Regular.ttf
+        - asset: assets/fonts/Spectral-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Spectral-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Spectral-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: PT Serif
+      fonts:
+        - asset: assets/fonts/PTSerif-Regular.ttf
+        - asset: assets/fonts/PTSerif-Italic.ttf
+          style: italic
+        - asset: assets/fonts/PTSerif-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/PTSerif-BoldItalic.ttf
+          weight: 700
+          style: italic
+    - family: Cardo
+      fonts:
+        - asset: assets/fonts/Cardo-Regular.ttf
+        - asset: assets/fonts/Cardo-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Cardo-Bold.ttf
+          weight: 700

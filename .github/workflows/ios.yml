@@ -1,0 +1,230 @@
+# Can Grimmic be built for iPhone at all?
+#
+# There is no Mac here, so this is the only way to find out. Nothing in
+# this workflow signs anything or needs an Apple account: it answers the
+# two questions that decide whether an iOS port is worth paying for.
+#
+#   1. Does espeak-ng compile for iOS? It is 83 MB of vendored C built by
+#      upstream CMake, and it is the reading voice — Kokoro and Piper both
+#      phonemise through it. If this cannot be built, the iOS app either
+#      falls back to Apple's system voice or does not happen.
+#
+#   2. Does everything else compile? Flutter, ONNX Runtime, the plugins.
+#
+# The jobs are deliberately separate and both run to completion, so one
+# failure does not hide the other answer.
+name: iOS build check
+
+on:
+  workflow_dispatch:        # run it by hand from the Actions tab
+  push:
+    paths:
+      - 'packages/espeak_ffi/**'
+      - 'ios/**'
+      - 'lib/**'
+      - 'pubspec.yaml'
+      - '.github/workflows/ios.yml'
+
+jobs:
+  espeak:
+    name: 1. Does espeak-ng compile for iOS?
+    runs-on: macos-14        # Apple Silicon runner
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      # The first run of this workflow went GREEN in 27 seconds without
+      # building espeak at all: the source was gitignored, so the
+      # `if (EXISTS ...)` guard in the CMakeLists was simply false and it
+      # compiled the shim alone. A check that cannot fail is worse than no
+      # check, so the source is asserted before anything is built.
+      - name: The source must actually be here
+        run: |
+          test -f packages/espeak_ffi/native/espeak-ng/CMakeLists.txt             || { echo "espeak-ng source missing — submodule did not check out"; exit 1; }
+          echo "espeak-ng present: $(git -C packages/espeak_ffi/native/espeak-ng describe --tags 2>/dev/null || echo unknown)"
+
+      - name: Show the toolchain
+        run: |
+          cmake --version
+          xcodebuild -version
+
+      # The app never asks espeak to make a sound, only to say which
+      # sounds a sentence is made of — so the audio backends are off, and
+      # the `data` target is excluded because it compiles dictionaries by
+      # RUNNING the freshly built binary, which cannot work cross-compiled.
+      - name: Configure for arm64 iPhone
+        id: configure
+        shell: bash          # -eo pipefail: `cmd | tee` must not hide a failure
+        run: |
+          # espeak-ng reads its phoneme tables with glibc's endian macros
+          # (le16toh and friends). Apple has the same operations under
+          # different names in libkern/OSByteOrder.h, so they are mapped
+          # here rather than by patching the submodule.
+          ENDIAN_SHIM="-include libkern/OSByteOrder.h"
+          for n in 16 32 64; do
+            ENDIAN_SHIM="$ENDIAN_SHIM -Dle${n}toh=OSSwapLittleToHostInt${n}"
+            ENDIAN_SHIM="$ENDIAN_SHIM -Dbe${n}toh=OSSwapBigToHostInt${n}"
+            ENDIAN_SHIM="$ENDIAN_SHIM -Dhtole${n}=OSSwapHostToLittleInt${n}"
+            ENDIAN_SHIM="$ENDIAN_SHIM -Dhtobe${n}=OSSwapHostToBigInt${n}"
+          done
+          echo "shim: $ENDIAN_SHIM"
+          cmake -S packages/espeak_ffi/src -B build-ios \
+            -G Xcode \
+            -DCMAKE_SYSTEM_NAME=iOS \
+            -DCMAKE_OSX_ARCHITECTURES=arm64 \
+            -DCMAKE_OSX_DEPLOYMENT_TARGET=16.0 \
+            -DBUILD_SHARED_LIBS=OFF \
+            -DUSE_SPEECHPLAYER=OFF -DUSE_MBROLA=OFF -DUSE_LIBSONIC=OFF \
+            -DUSE_LIBPCAUDIO=OFF -DUSE_ASYNC=OFF \
+            -DBUILD_TESTING=OFF -DESPEAK_BUILD_MANPAGES=OFF             -DCMAKE_MACOSX_BUNDLE=OFF             -DCMAKE_XCODE_ATTRIBUTE_CODE_SIGNING_ALLOWED=NO             -DCMAKE_XCODE_ATTRIBUTE_CODE_SIGNING_REQUIRED=NO             -DCMAKE_XCODE_ATTRIBUTE_CODE_SIGN_IDENTITY="" \
+            -DCMAKE_C_FLAGS="$ENDIAN_SHIM" \
+            2>&1 | tee configure.log
+
+      - name: Build it
+        shell: bash          # as above: the pipe must not swallow the exit code
+        run: |
+          # Name the target rather than trusting ALL: espeak-ng is added with
+          # EXCLUDE_FROM_ALL, so what gets built by default is not obvious.
+          cmake --build build-ios --config Release --target espeak_ffi 2>&1 | tee build.log
+          echo "--- what came out ---"
+          find build-ios \( -name '*.a' -o -name '*.dylib' \) -print
+
+      # Exiting 0 is not the same as having built espeak. Prove a real
+      # espeak-ng library came out the other end.
+      # Two seconds and no library means espeak_ffi built ALONE — the
+      # shim without the thing it wraps. These print where that decision
+      # was made, on the page, instead of in an artifact nobody opens.
+      - name: What did CMake actually decide?
+        if: always()
+        shell: bash
+        run: |
+          echo "===== did it find espeak? ====="
+          grep -iE "espeak|HAVE_ESPEAK|Configuring done|add_subdirectory" configure.log | head -40 || true
+          echo
+          echo "===== targets in the generated project ====="
+          xcodebuild -list -project build-ios/*.xcodeproj 2>/dev/null | head -40 || true
+          echo
+          echo "===== what the build produced ====="
+          find build-ios -maxdepth 3 -type d | head -25
+          echo "--- any libraries anywhere ---"
+          find build-ios \( -name '*.a' -o -name '*.dylib' \) -print | head -20
+          echo "--- the path CMake was told to look in ---"
+          ls packages/espeak_ffi/native/espeak-ng/CMakeLists.txt && echo "source IS present"
+
+      - name: An espeak library must exist
+        shell: bash
+        run: |
+          found=$(find build-ios -iname '*espeak-ng*' \( -name '*.a' -o -name '*.dylib' \) | head -1)
+          test -n "$found" || { echo "no espeak-ng library was produced"; exit 1; }
+          echo "built: $found"
+          file "$found"
+          lipo -info "$found" 2>/dev/null || true
+
+      - name: Keep the logs either way
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: espeak-ios-logs
+          path: |
+            configure.log
+            build.log
+          if-no-files-found: ignore
+
+  app:
+    name: 2. Does the Flutter app compile for iOS?
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.44.9'
+          channel: stable
+          cache: true
+
+      - name: Flutter's own view of the machine
+        run: flutter doctor -v
+
+      - run: flutter pub get
+
+      # --no-codesign is the whole point: no Apple account, no
+      # certificates, no provisioning profile. It compiles and links, and
+      # stops short of producing something installable.
+      - name: Build (unsigned)
+        shell: bash          # the pipe must not hide a failed build here either
+        run: |
+          # --verbose because Flutter swallows Xcode's own errors and
+          # prints generic advice about signing instead, which sent me
+          # looking in the wrong place.
+          set +e
+          flutter build ios --release --no-codesign --verbose 2>&1 | tee ios-build.log
+          code=${PIPESTATUS[0]}
+          set -e
+          if [ $code -ne 0 ]; then
+            echo "===== the actual errors ====="
+            grep -iE "error:|fatal error|PhaseScriptExecution failed|ld: " ios-build.log               | grep -viE "deprecat" | tail -25
+          fi
+          exit $code
+
+      - name: What was produced
+        if: always()
+        run: |
+          ls -la build/ios/iphoneos/ 2>/dev/null || echo "no product"
+          du -sh build/ios/iphoneos/Runner.app 2>/dev/null || true
+
+      # Building is not the same as containing. The app shipped once with
+      # a stub espeak — every function returning -1 — because the pod
+      # compiled the shim without HAVE_ESPEAK and linked nothing. It built
+      # perfectly and read aloud in Siri's voice. So the binary is now
+      # searched for a symbol only espeak-ng can provide.
+      - name: The app must actually contain espeak
+        shell: bash
+        run: |
+          APP=build/ios/iphoneos/Runner.app
+          echo "===== what is in the bundle ====="
+          ls -la "$APP" | head -20
+          echo "main binary:"
+          ls -la "$APP/Runner" 2>/dev/null || echo "  no Runner binary!"
+          echo "frameworks:"
+          ls "$APP/Frameworks" 2>/dev/null | head -20 || echo "  none"
+
+          # phondata and phontab are the data files espeak opens. Nothing
+          # else in this app mentions them, and strings survive the
+          # stripping that a Release build does to symbols.
+          echo "===== searching for espeak ====="
+          if grep -rql "phondata" "$APP" 2>/dev/null; then
+            echo "espeak IS in the app:"
+            grep -rl "phondata" "$APP" 2>/dev/null | head -5
+          else
+            echo "NO espeak anywhere in the bundle" >&2
+            exit 1
+          fi
+
+      # An unsigned .ipa is what Sideloadly and AltStore take. They sign it
+      # on the way in with an ordinary free Apple ID, which is how this gets
+      # onto a phone with no Mac, no developer account and no App Store —
+      # at the price of a seven-day expiry.
+      - name: Wrap it as an installable .ipa
+        shell: bash
+        run: |
+          mkdir -p Payload
+          cp -R build/ios/iphoneos/Runner.app Payload/
+          zip -qry Grimmic-unsigned.ipa Payload
+          ls -lh Grimmic-unsigned.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Grimmic-iphone-unsigned-ipa
+          path: Grimmic-unsigned.ipa
+          if-no-files-found: error
+
+      - name: Keep the log either way
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-build-log
+          path: ios-build.log
+          if-no-files-found: ignore

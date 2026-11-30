@@ -1,0 +1,28 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# platform build output
+ios/Pods/
+ios/.symlinks/
+android/.gradle/
+android/local.properties
+windows/flutter/ephemeral/
+
+# a real book used as a test fixture — big, and not ours to redistribute
+test/fixtures/book.epub
+
+# JVM crash dumps from a build that ran out of memory
+android/hs_err_pid*.log
+
+# release signing: never in the repo
+android/key.properties
+*.jks
+*.keystore
+lineage.bin

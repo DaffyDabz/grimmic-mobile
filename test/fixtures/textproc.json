@@ -1,0 +1,2375 @@
+{
+ "plain": {
+  "raw": "Hello there. This is a second sentence! And a third?",
+  "display": "Hello there. This is a second sentence! And a third?",
+  "sentences": [
+   {
+    "text": "Hello there.",
+    "speak": "Hello there.",
+    "start": 0,
+    "end": 12,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "This is a second sentence!",
+    "speak": "This is a second sentence!",
+    "start": 13,
+    "end": 39,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "And a third?",
+    "speak": "And a third?",
+    "start": 40,
+    "end": 52,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "heading": {
+  "raw": "Chapter I\n\nThe first paragraph begins here. It has two sentences.",
+  "display": "Chapter I\n\nThe first paragraph begins here. It has two sentences.",
+  "sentences": [
+   {
+    "text": "Chapter I",
+    "speak": "Chapter I",
+    "start": 0,
+    "end": 9,
+    "block": 0,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "The first paragraph begins here.",
+    "speak": "The first paragraph begins here.",
+    "start": 11,
+    "end": 43,
+    "block": 1,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "It has two sentences.",
+    "speak": "It has two sentences.",
+    "start": 44,
+    "end": 65,
+    "block": 1,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "abbrev": {
+  "raw": "Mr. Baum met Dr. Jones in the U.S. on Feb. 3. They talked.",
+  "display": "Mr. Baum met Dr. Jones in the U.S. on Feb. 3. They talked.",
+  "sentences": [
+   {
+    "text": "Mr. Baum met Dr. Jones in the U.S. on Feb.",
+    "speak": "Mister Baum met Doctor Jones in the U.S. on Feb.",
+    "start": 0,
+    "end": 42,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "3.",
+    "speak": "3.",
+    "start": 43,
+    "end": 45,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "They talked.",
+    "speak": "They talked.",
+    "start": 46,
+    "end": 58,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "initials": {
+  "raw": "J. R. R. Tolkien wrote it. So did C. S. Lewis.",
+  "display": "J. R. R. Tolkien wrote it. So did C. S. Lewis.",
+  "sentences": [
+   {
+    "text": "J. R. R. Tolkien wrote it.",
+    "speak": "J. R. R. Tolkien wrote it.",
+    "start": 0,
+    "end": 26,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "So did C. S. Lewis.",
+    "speak": "So did C. S. Lewis.",
+    "start": 27,
+    "end": 46,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "decimals": {
+  "raw": "It cost $3.50 and weighed 2.5 kilos. That is a lot.",
+  "display": "It cost $3.50 and weighed 2.5 kilos. That is a lot.",
+  "sentences": [
+   {
+    "text": "It cost $3.50 and weighed 2.5 kilos.",
+    "speak": "It cost 3.50 dollarsand weighed 2.5 kilos.",
+    "start": 0,
+    "end": 36,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "That is a lot.",
+    "speak": "That is a lot.",
+    "start": 37,
+    "end": 51,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "quotes": {
+  "raw": "“Come along,” said Dorothy. “We must go.” She walked on.",
+  "display": "“Come along,” said Dorothy. “We must go. She walked on.",
+  "sentences": [
+   {
+    "text": "“Come along,” said Dorothy.",
+    "speak": "\"Come along,\" said Dorothy.",
+    "start": 0,
+    "end": 27,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "“We must go.",
+    "speak": "\"We must go.",
+    "start": 28,
+    "end": 40,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "She walked on.",
+    "speak": "She walked on.",
+    "start": 41,
+    "end": 55,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "money": {
+  "raw": "It cost $5 million to build. Then $2.3 billion more.",
+  "display": "It cost $5 million to build. Then $2.3 billion more.",
+  "sentences": [
+   {
+    "text": "It cost $5 million to build.",
+    "speak": "It cost 5 million dollars to build.",
+    "start": 0,
+    "end": 28,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Then $2.3 billion more.",
+    "speak": "Then 2.3 billion dollars more.",
+    "start": 29,
+    "end": 52,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "percent": {
+  "raw": "Sales rose 15% and fell 3% later.",
+  "display": "Sales rose 15% and fell 3% later.",
+  "sentences": [
+   {
+    "text": "Sales rose 15% and fell 3% later.",
+    "speak": "Sales rose 15 percent and fell 3 percent later.",
+    "start": 0,
+    "end": 33,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "dash": {
+  "raw": "She paused — thinking hard — and then spoke.",
+  "display": "She paused — thinking hard — and then spoke.",
+  "sentences": [
+   {
+    "text": "She paused — thinking hard — and then spoke.",
+    "speak": "She paused, thinking hard, and then spoke.",
+    "start": 0,
+    "end": 44,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "markdown": {
+  "raw": "# A Title\n\nSome **bold** and *italic* text here.\n\n- a bullet\n- another bullet",
+  "display": "A Title\n\nSome bold and italic text here. a bullet another bullet",
+  "sentences": [
+   {
+    "text": "A Title",
+    "speak": "A Title",
+    "start": 0,
+    "end": 7,
+    "block": 0,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "Some bold and italic text here. a bullet another bullet",
+    "speak": "Some bold and italic text here. a bullet another bullet",
+    "start": 9,
+    "end": 64,
+    "block": 1,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "junk": {
+  "raw": "Chapter 2\n\n42\n\nPage 7 of 30\n\nReal text follows here.",
+  "display": "Chapter 2\n\nReal text follows here.",
+  "sentences": [
+   {
+    "text": "Chapter 2",
+    "speak": "Chapter 2",
+    "start": 0,
+    "end": 9,
+    "block": 0,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "Real text follows here.",
+    "speak": "Real text follows here.",
+    "start": 11,
+    "end": 34,
+    "block": 1,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "upper": {
+  "raw": "THE END\n\nAnd then the story finished.",
+  "display": "THE END\n\nAnd then the story finished.",
+  "sentences": [
+   {
+    "text": "THE END",
+    "speak": "THE END",
+    "start": 0,
+    "end": 7,
+    "block": 0,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "And then the story finished.",
+    "speak": "And then the story finished.",
+    "start": 9,
+    "end": 37,
+    "block": 1,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "ellipsis": {
+  "raw": "She waited… and waited. Nothing came.",
+  "display": "She waited… and waited. Nothing came.",
+  "sentences": [
+   {
+    "text": "She waited… and waited.",
+    "speak": "She waited... and waited.",
+    "start": 0,
+    "end": 23,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Nothing came.",
+    "speak": "Nothing came.",
+    "start": 24,
+    "end": 37,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "footnote": {
+  "raw": "This is cited[12] in the text. So is this[3].",
+  "display": "This is cited[12] in the text. So is this[3].",
+  "sentences": [
+   {
+    "text": "This is cited[12] in the text.",
+    "speak": "This is cited in the text.",
+    "start": 0,
+    "end": 30,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "So is this[3].",
+    "speak": "So is this.",
+    "start": 31,
+    "end": 45,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "multiline": {
+  "raw": "A paragraph that is\nwrapped across lines\nlike this one.\n\nAnother paragraph.",
+  "display": "A paragraph that is wrapped across lines like this one.\n\nAnother paragraph.",
+  "sentences": [
+   {
+    "text": "A paragraph that is wrapped across lines like this one.",
+    "speak": "A paragraph that is wrapped across lines like this one.",
+    "start": 0,
+    "end": 55,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Another paragraph.",
+    "speak": "Another paragraph.",
+    "start": 57,
+    "end": 75,
+    "block": 1,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "ampersand": {
+  "raw": "Smith & Jones opened at 9 a.m. sharp.",
+  "display": "Smith & Jones opened at 9 a.m. sharp.",
+  "sentences": [
+   {
+    "text": "Smith & Jones opened at 9 a.m. sharp.",
+    "speak": "Smith and Jones opened at 9 AM sharp.",
+    "start": 0,
+    "end": 37,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "temps": {
+  "raw": "It hit 90°F today. Yesterday was 30°C.",
+  "display": "It hit 90°F today. Yesterday was 30°C.",
+  "sentences": [
+   {
+    "text": "It hit 90°F today.",
+    "speak": "It hit 90 degrees Fahrenheit today.",
+    "start": 0,
+    "end": 18,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Yesterday was 30°C.",
+    "speak": "Yesterday was 30 degrees Celsius.",
+    "start": 19,
+    "end": 38,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "no_number": {
+  "raw": "See No. 5 for details. But no. it is not.",
+  "display": "See No. 5 for details. But no. it is not.",
+  "sentences": [
+   {
+    "text": "See No. 5 for details.",
+    "speak": "See Number 5 for details.",
+    "start": 0,
+    "end": 22,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "But no. it is not.",
+    "speak": "But no. it is not.",
+    "start": 23,
+    "end": 41,
+    "block": 0,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ },
+ "real_book": {
+  "raw": "## The Project Gutenberg eBook of The Wonderful Wizard of Oz\n\nTitle : The Wonderful Wizard of Oz\n\nAuthor : L. Frank Baum\n\nRelease date : February 1, 1993 [eBook #55] Most recently updated: December 29, 2024\n\nLanguage : English\n\nOther information and formats : www.gutenberg.org/ebooks/55\n\n## The Wonderful Wizard of Oz\n\n## by L. Frank Baum\n\nThis book is dedicated to my good friend & comrade My Wife L.F.B.\n\n## Contents\n\n## Introduction\n\nFolklore, legends, myths and fairy tales have followed childhood through the\nages, for every healthy youngster has a wholesome and instinctive love for\nstories fantastic, marvelous and manifestly unreal. The winged fairies of Grimm\nand Andersen have brought more happiness to childish hearts than all other\nhuman creations.\n\nYet the old time fairy tale, having served for generations, may now be classed\nas “historical” in the children’s library; for the time has\ncome for a series of newer “wonder tales” in which the stereotyped\ngenie, dwarf and fairy are eliminated, together with all the horrible and\nblood-curdling incidents devised by their authors to point a fearsome moral to\neach tale. Modern education includes morality; therefore the modern child seeks\nonly entertainment in its wonder tales and gladly dispenses with all\ndisagreeable incident.\n\nHaving this thought in mind, the story of “The Wonderful Wizard of\nOz” was written solely to please children of today. It aspires to being a\nmodernized fairy tale, in which the wonderment and joy are retained and the\nheartaches and nightmares are left out.\n\nL. Frank Baum Chicago, April, 1900.\n\n## The Wonderful Wizard of Oz\n\n## Chapter I The Cyclone\n\nDorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who\nwas a farmer, and Aunt Em, who was the farmer’s wife. Their house was\nsmall, for the lumber to build it had to be carried by wagon many miles. There\nwere four walls, a floor and a roof, which made one room; and this room\ncontained a rusty looking cookstove, a cupboard for the dishes, a table, three\nor four chairs, and the beds. Uncle Henry and Aunt Em had a big bed in one\ncorner, and Dorothy a little bed in another corner. There was no garret at all,\nand no cellar—except a small hole dug in the ground, called a cyclone\ncellar, where the family could go in case one of those great whirlwinds arose,\nmighty enough to crush any building in its path. It was reached by a trap door\nin the middle of the floor, from which a ladder led down into the small, dark\nhole.\n\nWhen Dorothy stood in the doorway and looked around, she could see nothing but\nthe great gray prairie on every side. Not a tree nor a house broke the broad\nsweep of flat country that reached to the edge of the sky in all directions.\nThe sun had baked the plowed land into a gray mass, with little cracks running\nthrough it. Even the grass was not green, for the sun had burned the tops of\nthe long blades until they were the same gray color to be seen everywhere. Once\nthe house had been painted, but the sun blistered the paint and the rains\nwashed it away, and now the house was as dull and gray as everything else.\n\nWhen Aunt Em came there to live she was a young, pretty wife. The sun and wind\nhad changed her, too. They had taken the sparkle from her eyes and left them a\nsober gray; they had taken the red from her cheeks and lips, and they were gray\nalso. She was thin and gaunt, and never smiled now. When Dorothy, who was an\norphan, first came to her, Aunt Em had been so startled by the child’s\nlaughter that she would scream and press her hand upon her heart whenever\nDorothy’s merry voice reached her ears; and she still looked at the\nlittle girl with wonder that she could find anything to laugh at.\n\nUncle Henry never laughed. He worked hard from morning till night and did not\nknow what joy was. He was gray also, from his long beard to his rough boots,\nand he looked stern and solemn, and rarely spoke.\n\nIt was Toto that made Dorothy laugh, and saved her from growing as gray as her\nother surroundings. Toto was not gray; he was a little black dog, with long\nsilky hair and small black eyes that twinkled merrily on either side of his\nfunny, wee nose. Toto played all day long, and Dorothy played with him, and\nloved him dearly.\n\nToday, however, they were not playing. Uncle Henry sat upon the doorstep and\nlooked anxiously at the sky, which was even grayer than usual. Dorothy stood in\nthe door with Toto in her arms, and looked at the sky too. Aunt Em was washing\nthe dishes.\n\nFrom the far north they heard a low wail of the wind, and Uncle Henry and\nDorothy could see where the long grass bowed in waves before the coming storm.\nThere now came a sharp whistling in the air from the south, and as they turned\ntheir eyes that way they saw ripples in the grass coming from that direction\nalso.\n\nSuddenly Uncle Henry stood up.\n\n“There’s a cyclone coming, Em,” he called to his wife.\n“I’ll go look after the stock.” Then he ran toward the sheds\nwhere the cows and horses were kept.\n\nAunt Em dropped her work and came to the door. One glance told her of the\ndanger close at hand.\n\n“Quick, Dorothy!” she screamed. “Run for the cellar!”\n\nToto jumped out of Dorothy’s arms and hid under the bed, and the girl\nstarted to get him. Aunt Em, badly frightened, threw open the trap door in the\nfloor and climbed down the ladder into the small, dark hole. Dorothy caught\nToto at last and started to follow her aunt. When she was halfway across the\nroom there came a great shriek from the wind, and the house shook so hard that\nshe lost her footing and sat down suddenly upon the floor.\n\nThen a strange thing happened.\n\nThe house whirled around two or three times and rose slowly through the air.\nDorothy felt as if she were going up in a balloon.\n\nThe north and south winds met where the house stood, and made it the exact\ncenter of the cyclone. In the middle of a cyclone the air is generally still,\nbut the great pressure of the wind on every side of the house raised it up\nhigher and higher, until it was at the very top of the cyclone; and there it\nremained and was carried miles and miles away as easily as you could carry a\nfeather.\n\nIt was very dark, and the wind howled horribly around her, but Dorothy found\nshe was riding quite easily. After the first few whirls around, and one other\ntime when the house tipped badly, she felt as if she were being rocked gently,\nlike a baby in a cradle.\n\nToto did not like it. He ran about the room, now here, now there, barking\nloudly; but Dorothy sat quite still on the floor and waited to see what would\nhappen.\n\nOnce Toto got too near the open trap door, and fell in; and at first the little\ngirl thought she had lost him. But soon she saw one of his ears sticking up\nthrough the hole, for the strong pressure of the air was keeping him up so that\nhe could not fall. She crept to the hole, caught Toto by the ear, and dragged\nhim into the room again, afterward closing the trap door so that no more\naccidents could happen.\n\nHour after hour passed away, and slowly Dorothy got over her fright; but she\nfelt quite lonely, and the wind shrieked so loudly all about her that she\nnearly became deaf. At first she had wondered if she would be dashed to pieces\nwhen the house fell again; but as the hours passed and nothing terrible\nhappened, she stopped worrying and resolved to wait calmly and see what the\nfuture would bring. At last she crawled over the swaying floor to her bed, and\nlay down upon it; and Toto followed and lay down beside her.\n\nIn spite of the swaying of the house and the wailing of the wind, Dorothy soon\nclosed her eyes and fell fast asleep.\n\n## Chapter II The Council with the Munchkins\n\nShe was awakened by a shock, so sudden and severe that if Dorothy had not been\nlying on the soft bed she might have been hurt. As it was, the jar made her\ncatch her breath and wonder what had happened; and Toto put his cold little\nnose into her face and whined dismally. Dorothy sat up and noticed that the\nhouse was not moving; nor was it dark, for the bright sunshine came in at the\nwindow, flooding the little room. She sprang from her bed and with Toto at her\nheels ran and opened the door.\n\nThe little girl gave a cry of amazement and looked about her, her eyes growing\nbigger and bigger at the wonderful sights she saw.\n\nThe cyclone had set the house down very gently—for a cyclone—in the\nmidst of a country of marvelous beauty. There were lovely patches of greensward\nall about, with stately trees bearing rich and luscious fruits. Banks of\ngorgeous flowers were on every hand, and birds with rare and brilliant plumage\nsang and fluttered in the trees and bushes. A little way off was a small brook,\nrushing and sparkling along between green banks, and murmuring in a voice very\ngrateful to a little girl who had lived so long on the dry, gray prairies.\n\nWhile she stood looking eagerly at the strange and beautiful sights, she\nnoticed coming toward her a group of the queerest people she had ever seen.\nThey were not as big as the grown folk she had always been used to; but neither\nwere they very small. In fact, they seemed about as tall as Dorothy, who was a\nwell-grown child for her age, although they were, so far as looks go, many\nyears older.\n\nThree were men and one a woman, and all were oddly dressed. They wore round\nhats that rose to a small point a foot above their heads, with little bells\naround the brims that tinkled sweetly as they moved. The hats of the men were\nblue; the little woman’s hat was white, and she wore a white gown that\nhung in pleats from her shoulders. Over it were sprinkled little stars that\nglistened in the sun like diamonds. The men were dressed in blue, of the same\nshade as their hats, and wore well-polished boots with a deep roll of blue at\nthe tops. The men, Dorothy thought, were about as old as Uncle Henry, for two\nof them had beards. But the little woman was doubtless much older. Her face was\ncovered with wrinkles, her hair was nearly white, and she walked rather\nstiffly.\n\nWhen these people drew near the house where Dorothy was standing in the\ndoorway, they paused and whispered among themselves, as if afraid to come\nfarther. But the little old woman walked up to Dorothy, made a low bow and\nsaid, in a sweet voice:\n\n“You are welcome, most noble Sorceress, to the land of the Munchkins. We\nare so grateful to you for having killed the Wicked Witch of the East, and for\nsetting our people free from bondage.”\n\nDorothy listened to this speech with wonder. What could the little woman\npossibly mean by calling her a sorceress, and saying she had killed the Wicked\nWitch of the East? Dorothy was an innocent, harmless little girl, who had been\ncarried by a cyclone many miles from home; and she had never killed anything in\nall her life.\n\nBut the little woman evidently expected her to answer; so Dorothy said, with\nhesitation, “You are very kind, but there must be some mistake. I have\nnot killed anything.”\n\n“Your house did, anyway,” replied the little old woman, with a\nlaugh, “and that is the same thing. See!” she continued, pointing\nto the corner of the house. “There are her two feet, still sticking out\nfrom under a block of wood.”\n\nDorothy looked, and gave a little cry of fright. There, indeed, just under the\ncorner of the great beam the house rested on, two feet were sticking out, shod\nin silver shoes with pointed toes.\n\n“Oh, dear! Oh, dear!” cried Dorothy, clasping her hands together in\ndismay. “The house must have fallen on her. Whatever shall we do?”\n\n“There is nothing to be done,” said the little woman calmly.\n\n“But who was she?” asked Dorothy.\n\n“She was the Wicked Witch of the East, as I said,” answered the\nlittle woman. “She has held all the Munchkins in bondage for many years,\nmaking them slave for her night and day. Now they are all set free, and are\ngrateful to you for the favor.”\n\n“Who are the Munchkins?” inquired Dorothy.\n\n“They are the people who live in this land of the East where the Wicked\nWitch ruled.”\n\n“Are you a Munchkin?” asked Dorothy.\n\n“No, but I am their friend, although I live in the land of the North.\nWhen they saw the Witch of the East was dead the Munchkins sent a swift\nmessenger to me, and I came at once. I am the Witch of the North.”\n\n“Oh, gracious!” cried Dorothy. “Are you a real witch?”\n\n“Yes, indeed,” answered the little woman. “But I am a good\nwitch, and the people love me. I am not as powerful as the Wicked Witch was who\nruled here, or I should have set the people free myself.”\n\n“But I thought all witches were wicked,” said the girl, who was\nhalf frightened at facing a real witch.\n\n“Oh, no, that is a great mistake.\nThere were only four witches in all the Land of Oz, and two of them, those who\nlive in the North and the South, are good witches. I know this is true, for I\nam one of them myself, and cannot be mistaken. Those who dwelt in the East and\nthe West were, indeed, wicked witches; but now that you have killed one of\nthem, there is but one Wicked Witch in all the Land of Oz—the one who\nlives in the West.”\n\n“But,” said Dorothy, after a moment’s thought, “Aunt Em\nhas told me that the witches were all dead—years and years ago.”\n\n“Who is Aunt Em?” inquired the little old woman.\n\n“She is my aunt who lives in Kansas, where I came from.”\n\nThe Witch of the North seemed to think for a time, with her head bowed and her\neyes upon the ground. Then she looked up and said, “I do not know where\nKansas is, for I have never heard that country mentioned before. But tell me,\nis it a civilized country?”\n\n“Oh, yes,” replied Dorothy.\n\n“Then that accounts for it. In the civilized countries I believe there\nare no witches left, nor wizards, nor sorceresses, nor magicians. But, you see,\nthe Land of Oz has never been civilized, for we are cut off from all the rest\nof the world. Therefore we still have witches and wizards amongst us.”\n\n“Who are the wizards?” asked Dorothy.\n\n“Oz himself is the Great Wizard,” answered the Witch, sinking her\nvoice to a whisper. “He is more powerful than all the rest of us\ntogether. He lives in the City of Emeralds.”\n\nDorothy was going to ask another question, but just then the Munchkins, who had\nbeen standing silently by, gave a loud shout and pointed to the corner of the\nhouse where the Wicked Witch had been lying.\n\n“What is it?” asked the little old woman, and looked, and began to\nlaugh. The feet of the dead Witch had disappeared entirely, and nothing was\nleft but the silver shoes.\n\n“She was so old,” explained the Witch of the North, “that she\ndried up quickly in the sun. That is the end of her. But the silver shoes are\nyours, and you shall have them to wear.” She reached down and picked up\nthe shoes, and after shaking the dust out of them handed them to Dorothy.\n\n“The Witch of the East was proud of those silver shoes,” said one\nof the Munchkins, “and there is some charm connected with them; but what\nit is we never knew.”\n\nDorothy carried the shoes into the house and placed them on the table. Then she\ncame out again to the Munchkins and said:\n\n“I am anxious to get back to my aunt and uncle, for I am sure they will\nworry about me. Can you help me find my way?”\n\nThe Munchkins and the Witch first looked at one another, and then at Dorothy,\nand then shook their heads.\n\n“At the East, not far from here,” said one, “there is a great\ndesert, and none could live to cross it.”\n\n“It is the same at the South,” said another, “for I have been\nthere and seen it. The South is the country of the Quadlings.”\n\n“I am told,” said the third man, “that it is the same at the\nWest. And that country, where the Winkies live, is ruled by the Wicked Witch of\nthe West, who would make you her slave if you passed her way.”\n\n“The North is my home,” said the old lady, “and at its edge\nis the same great desert that surrounds this Land of Oz. I’m afraid, my\ndear, you will have to live with us.”\n\nDorothy began to sob at this, for she felt lonely among all these strange\npeople. Her tears seemed to grieve the kind-hearted Munchkins, for they\nimmediately took out their handkerchiefs and began to weep also. As for the\nlittle old woman, she took off her cap and balanced the point on the end of her\nnose, while she counted “One, two, three” in a solemn voice. At\nonce the cap changed to a slate, on which was written in big, white chalk\nmarks:\n\n“LET DOROTHY GO TO THE CITY OF EMERALDS”\n\nThe little old woman took the slate from her nose, and having read the words on\nit, asked, “Is your name Dorothy, my dear?”\n\n“Yes,” answered the child, looking up and drying her tears.\n\n“Then you must go to the City of Emeralds. Perhaps Oz will help\nyou.”\n\n“Where is this city?” asked Dorothy.\n\n“It is exactly in the center of the country, and is ruled by Oz, the\nGreat Wizard I told you of.”\n\n“Is he a good man?” inquired the girl anxiously.\n\n“He is a good Wizard. Whether he is a man or not I cannot tell, for I\nhave never seen him.”\n\n“How can I get there?” asked Dorothy.\n\n“You must walk. It is a long journey, through a country that is sometimes\npleasant and sometimes dark and terrible. However, I will use all the magic\narts I know of to keep you from harm.”\n\n“Won’t you go with me?” pleaded the girl, who had begun to\nlook upon the little old woman as her only friend.\n\n“No, I cannot do that,” she replied, “but I will give you my\nkiss, and no one will dare injure a person who has been kissed by the Witch of\nthe North.”\n\nShe came close to Dorothy and kissed her gently on the forehead. Where her lips\ntouched the girl they left a round, shining mark, as Dorothy found out soon\nafter.\n\n“The road to the City of Emeralds is paved with yellow brick,” said\nthe Witch, “so you cannot miss it. When you get to Oz do not be afraid of\nhim, but tell your story and ask him to help you. Good-bye, my dear.”\n\nThe three Munchkins bowed low to her and wished her a pleasant journey, after\nwhich they walked away through the trees. The Witch gave Dorothy a friendly\nlittle nod, whirled around on her left heel three times, and straightway\ndisappeared, much to the surprise of little Toto, who barked after her loudly\nenough when she had gone, because he had been afraid even to growl while she\nstood by.\n\nBut Dorothy, knowing her to be a witch, had expected her to disappear in just\nthat way, and was not surprised in the least.\n\n## Chapter III How Dorothy Saved the Scarecrow\n\nWhen Dorothy was left alone she began to feel hungry. So she went to the\ncupboard and cut herself some bread, which she spread with butter. She gave\nsome to Toto, and taking a pail from the shelf she carried it down to the\nlittle brook and filled it with clear, sparkling water. Toto ran over to the\ntrees and began to bark at the birds sitting there. Dorothy went to get him,\nand saw such delicious fruit hanging from the branches that she gathered some\nof it, finding it just what she wanted to help out her breakfast.\n\nThen she went back to the house, and having helped herself and Toto to a good\ndrink of the cool, clear water, she set about making ready for the journey to\nthe City of Emeralds.\n\nDorothy had only one other dress, but that happened to be clean and was hanging\non a peg beside her bed. It was gingham, with checks of white and blue; and\nalthough the blue was somewhat faded with many washings, it was still a pretty\nfrock. The girl washed herself carefully, dressed herself in the clean gingham,\nand tied her pink sunbonnet on her head. She took a little basket and filled it\nwith bread from the cupboard, laying a white cloth over the top. Then she\nlooked down at her feet and noticed how old and worn her shoes were.\n\n“They surely will never do for a long journey, Toto,” she said. And\nToto looked up into her face with his little black eyes and wagged his tail to\nshow he knew what she meant.\n\nAt that moment Dorothy saw lying on the table the silver shoes that had\nbelonged to the Witch of the East.\n\n“I wonder if they will fit me,” she said to Toto. “They would\nbe just the thing to take a long walk in, for they could not wear out.”\n\nShe took off her old leather shoes and tried on the silver ones, ",
+  "display": "The Project Gutenberg eBook of The Wonderful Wizard of Oz\n\nTitle : The Wonderful Wizard of Oz\n\nAuthor : L. Frank Baum\n\nRelease date : February 1, 1993 [eBook #55] Most recently updated: December 29, 2024\n\nLanguage : English\n\nOther information and formats : www.gutenberg.org/ebooks/55\n\nThe Wonderful Wizard of Oz\n\nby L. Frank Baum\n\nThis book is dedicated to my good friend & comrade My Wife L.F.B.\n\nContents\n\nIntroduction\n\nFolklore, legends, myths and fairy tales have followed childhood through the ages, for every healthy youngster has a wholesome and instinctive love for stories fantastic, marvelous and manifestly unreal. The winged fairies of Grimm and Andersen have brought more happiness to childish hearts than all other human creations.\n\nYet the old time fairy tale, having served for generations, may now be classed as “historical” in the children’s library; for the time has come for a series of newer “wonder tales” in which the stereotyped genie, dwarf and fairy are eliminated, together with all the horrible and blood-curdling incidents devised by their authors to point a fearsome moral to each tale. Modern education includes morality; therefore the modern child seeks only entertainment in its wonder tales and gladly dispenses with all disagreeable incident.\n\nHaving this thought in mind, the story of “The Wonderful Wizard of Oz” was written solely to please children of today. It aspires to being a modernized fairy tale, in which the wonderment and joy are retained and the heartaches and nightmares are left out.\n\nL. Frank Baum Chicago, April, 1900.\n\nThe Wonderful Wizard of Oz\n\nChapter I The Cyclone\n\nDorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer’s wife. Their house was small, for the lumber to build it had to be carried by wagon many miles. There were four walls, a floor and a roof, which made one room; and this room contained a rusty looking cookstove, a cupboard for the dishes, a table, three or four chairs, and the beds. Uncle Henry and Aunt Em had a big bed in one corner, and Dorothy a little bed in another corner. There was no garret at all, and no cellar—except a small hole dug in the ground, called a cyclone cellar, where the family could go in case one of those great whirlwinds arose, mighty enough to crush any building in its path. It was reached by a trap door in the middle of the floor, from which a ladder led down into the small, dark hole.\n\nWhen Dorothy stood in the doorway and looked around, she could see nothing but the great gray prairie on every side. Not a tree nor a house broke the broad sweep of flat country that reached to the edge of the sky in all directions. The sun had baked the plowed land into a gray mass, with little cracks running through it. Even the grass was not green, for the sun had burned the tops of the long blades until they were the same gray color to be seen everywhere. Once the house had been painted, but the sun blistered the paint and the rains washed it away, and now the house was as dull and gray as everything else.\n\nWhen Aunt Em came there to live she was a young, pretty wife. The sun and wind had changed her, too. They had taken the sparkle from her eyes and left them a sober gray; they had taken the red from her cheeks and lips, and they were gray also. She was thin and gaunt, and never smiled now. When Dorothy, who was an orphan, first came to her, Aunt Em had been so startled by the child’s laughter that she would scream and press her hand upon her heart whenever Dorothy’s merry voice reached her ears; and she still looked at the little girl with wonder that she could find anything to laugh at.\n\nUncle Henry never laughed. He worked hard from morning till night and did not know what joy was. He was gray also, from his long beard to his rough boots, and he looked stern and solemn, and rarely spoke.\n\nIt was Toto that made Dorothy laugh, and saved her from growing as gray as her other surroundings. Toto was not gray; he was a little black dog, with long silky hair and small black eyes that twinkled merrily on either side of his funny, wee nose. Toto played all day long, and Dorothy played with him, and loved him dearly.\n\nToday, however, they were not playing. Uncle Henry sat upon the doorstep and looked anxiously at the sky, which was even grayer than usual. Dorothy stood in the door with Toto in her arms, and looked at the sky too. Aunt Em was washing the dishes.\n\nFrom the far north they heard a low wail of the wind, and Uncle Henry and Dorothy could see where the long grass bowed in waves before the coming storm. There now came a sharp whistling in the air from the south, and as they turned their eyes that way they saw ripples in the grass coming from that direction also.\n\nSuddenly Uncle Henry stood up.\n\n“There’s a cyclone coming, Em,” he called to his wife. “I’ll go look after the stock. Then he ran toward the sheds where the cows and horses were kept.\n\nAunt Em dropped her work and came to the door. One glance told her of the danger close at hand.\n\n“Quick, Dorothy!” she screamed. “Run for the cellar!”\n\nToto jumped out of Dorothy’s arms and hid under the bed, and the girl started to get him. Aunt Em, badly frightened, threw open the trap door in the floor and climbed down the ladder into the small, dark hole. Dorothy caught Toto at last and started to follow her aunt. When she was halfway across the room there came a great shriek from the wind, and the house shook so hard that she lost her footing and sat down suddenly upon the floor.\n\nThen a strange thing happened.\n\nThe house whirled around two or three times and rose slowly through the air. Dorothy felt as if she were going up in a balloon.\n\nThe north and south winds met where the house stood, and made it the exact center of the cyclone. In the middle of a cyclone the air is generally still, but the great pressure of the wind on every side of the house raised it up higher and higher, until it was at the very top of the cyclone; and there it remained and was carried miles and miles away as easily as you could carry a feather.\n\nIt was very dark, and the wind howled horribly around her, but Dorothy found she was riding quite easily. After the first few whirls around, and one other time when the house tipped badly, she felt as if she were being rocked gently, like a baby in a cradle.\n\nToto did not like it. He ran about the room, now here, now there, barking loudly; but Dorothy sat quite still on the floor and waited to see what would happen.\n\nOnce Toto got too near the open trap door, and fell in; and at first the little girl thought she had lost him. But soon she saw one of his ears sticking up through the hole, for the strong pressure of the air was keeping him up so that he could not fall. She crept to the hole, caught Toto by the ear, and dragged him into the room again, afterward closing the trap door so that no more accidents could happen.\n\nHour after hour passed away, and slowly Dorothy got over her fright; but she felt quite lonely, and the wind shrieked so loudly all about her that she nearly became deaf. At first she had wondered if she would be dashed to pieces when the house fell again; but as the hours passed and nothing terrible happened, she stopped worrying and resolved to wait calmly and see what the future would bring. At last she crawled over the swaying floor to her bed, and lay down upon it; and Toto followed and lay down beside her.\n\nIn spite of the swaying of the house and the wailing of the wind, Dorothy soon closed her eyes and fell fast asleep.\n\nChapter II The Council with the Munchkins\n\nShe was awakened by a shock, so sudden and severe that if Dorothy had not been lying on the soft bed she might have been hurt. As it was, the jar made her catch her breath and wonder what had happened; and Toto put his cold little nose into her face and whined dismally. Dorothy sat up and noticed that the house was not moving; nor was it dark, for the bright sunshine came in at the window, flooding the little room. She sprang from her bed and with Toto at her heels ran and opened the door.\n\nThe little girl gave a cry of amazement and looked about her, her eyes growing bigger and bigger at the wonderful sights she saw.\n\nThe cyclone had set the house down very gently—for a cyclone—in the midst of a country of marvelous beauty. There were lovely patches of greensward all about, with stately trees bearing rich and luscious fruits. Banks of gorgeous flowers were on every hand, and birds with rare and brilliant plumage sang and fluttered in the trees and bushes. A little way off was a small brook, rushing and sparkling along between green banks, and murmuring in a voice very grateful to a little girl who had lived so long on the dry, gray prairies.\n\nWhile she stood looking eagerly at the strange and beautiful sights, she noticed coming toward her a group of the queerest people she had ever seen. They were not as big as the grown folk she had always been used to; but neither were they very small. In fact, they seemed about as tall as Dorothy, who was a well-grown child for her age, although they were, so far as looks go, many years older.\n\nThree were men and one a woman, and all were oddly dressed. They wore round hats that rose to a small point a foot above their heads, with little bells around the brims that tinkled sweetly as they moved. The hats of the men were blue; the little woman’s hat was white, and she wore a white gown that hung in pleats from her shoulders. Over it were sprinkled little stars that glistened in the sun like diamonds. The men were dressed in blue, of the same shade as their hats, and wore well-polished boots with a deep roll of blue at the tops. The men, Dorothy thought, were about as old as Uncle Henry, for two of them had beards. But the little woman was doubtless much older. Her face was covered with wrinkles, her hair was nearly white, and she walked rather stiffly.\n\nWhen these people drew near the house where Dorothy was standing in the doorway, they paused and whispered among themselves, as if afraid to come farther. But the little old woman walked up to Dorothy, made a low bow and said, in a sweet voice:\n\n“You are welcome, most noble Sorceress, to the land of the Munchkins. We are so grateful to you for having killed the Wicked Witch of the East, and for setting our people free from bondage.”\n\nDorothy listened to this speech with wonder. What could the little woman possibly mean by calling her a sorceress, and saying she had killed the Wicked Witch of the East? Dorothy was an innocent, harmless little girl, who had been carried by a cyclone many miles from home; and she had never killed anything in all her life.\n\nBut the little woman evidently expected her to answer; so Dorothy said, with hesitation, “You are very kind, but there must be some mistake. I have not killed anything.”\n\n“Your house did, anyway,” replied the little old woman, with a laugh, “and that is the same thing. See!” she continued, pointing to the corner of the house. “There are her two feet, still sticking out from under a block of wood.”\n\nDorothy looked, and gave a little cry of fright. There, indeed, just under the corner of the great beam the house rested on, two feet were sticking out, shod in silver shoes with pointed toes.\n\n“Oh, dear! Oh, dear!” cried Dorothy, clasping her hands together in dismay. “The house must have fallen on her. Whatever shall we do?”\n\n“There is nothing to be done,” said the little woman calmly.\n\n“But who was she?” asked Dorothy.\n\n“She was the Wicked Witch of the East, as I said,” answered the little woman. “She has held all the Munchkins in bondage for many years, making them slave for her night and day. Now they are all set free, and are grateful to you for the favor.”\n\n“Who are the Munchkins?” inquired Dorothy.\n\n“They are the people who live in this land of the East where the Wicked Witch ruled.”\n\n“Are you a Munchkin?” asked Dorothy.\n\n“No, but I am their friend, although I live in the land of the North. When they saw the Witch of the East was dead the Munchkins sent a swift messenger to me, and I came at once. I am the Witch of the North.”\n\n“Oh, gracious!” cried Dorothy. “Are you a real witch?”\n\n“Yes, indeed,” answered the little woman. “But I am a good witch, and the people love me. I am not as powerful as the Wicked Witch was who ruled here, or I should have set the people free myself.”\n\n“But I thought all witches were wicked,” said the girl, who was half frightened at facing a real witch.\n\n“Oh, no, that is a great mistake. There were only four witches in all the Land of Oz, and two of them, those who live in the North and the South, are good witches. I know this is true, for I am one of them myself, and cannot be mistaken. Those who dwelt in the East and the West were, indeed, wicked witches; but now that you have killed one of them, there is but one Wicked Witch in all the Land of Oz—the one who lives in the West.”\n\n“But,” said Dorothy, after a moment’s thought, “Aunt Em has told me that the witches were all dead—years and years ago.”\n\n“Who is Aunt Em?” inquired the little old woman.\n\n“She is my aunt who lives in Kansas, where I came from.”\n\nThe Witch of the North seemed to think for a time, with her head bowed and her eyes upon the ground. Then she looked up and said, “I do not know where Kansas is, for I have never heard that country mentioned before. But tell me, is it a civilized country?”\n\n“Oh, yes,” replied Dorothy.\n\n“Then that accounts for it. In the civilized countries I believe there are no witches left, nor wizards, nor sorceresses, nor magicians. But, you see, the Land of Oz has never been civilized, for we are cut off from all the rest of the world. Therefore we still have witches and wizards amongst us.”\n\n“Who are the wizards?” asked Dorothy.\n\n“Oz himself is the Great Wizard,” answered the Witch, sinking her voice to a whisper. “He is more powerful than all the rest of us together. He lives in the City of Emeralds.”\n\nDorothy was going to ask another question, but just then the Munchkins, who had been standing silently by, gave a loud shout and pointed to the corner of the house where the Wicked Witch had been lying.\n\n“What is it?” asked the little old woman, and looked, and began to laugh. The feet of the dead Witch had disappeared entirely, and nothing was left but the silver shoes.\n\n“She was so old,” explained the Witch of the North, “that she dried up quickly in the sun. That is the end of her. But the silver shoes are yours, and you shall have them to wear. She reached down and picked up the shoes, and after shaking the dust out of them handed them to Dorothy.\n\n“The Witch of the East was proud of those silver shoes,” said one of the Munchkins, “and there is some charm connected with them; but what it is we never knew.”\n\nDorothy carried the shoes into the house and placed them on the table. Then she came out again to the Munchkins and said:\n\n“I am anxious to get back to my aunt and uncle, for I am sure they will worry about me. Can you help me find my way?”\n\nThe Munchkins and the Witch first looked at one another, and then at Dorothy, and then shook their heads.\n\n“At the East, not far from here,” said one, “there is a great desert, and none could live to cross it.”\n\n“It is the same at the South,” said another, “for I have been there and seen it. The South is the country of the Quadlings.”\n\n“I am told,” said the third man, “that it is the same at the West. And that country, where the Winkies live, is ruled by the Wicked Witch of the West, who would make you her slave if you passed her way.”\n\n“The North is my home,” said the old lady, “and at its edge is the same great desert that surrounds this Land of Oz. I’m afraid, my dear, you will have to live with us.”\n\nDorothy began to sob at this, for she felt lonely among all these strange people. Her tears seemed to grieve the kind-hearted Munchkins, for they immediately took out their handkerchiefs and began to weep also. As for the little old woman, she took off her cap and balanced the point on the end of her nose, while she counted “One, two, three” in a solemn voice. At once the cap changed to a slate, on which was written in big, white chalk marks:\n\n“LET DOROTHY GO TO THE CITY OF EMERALDS”\n\nThe little old woman took the slate from her nose, and having read the words on it, asked, “Is your name Dorothy, my dear?”\n\n“Yes,” answered the child, looking up and drying her tears.\n\n“Then you must go to the City of Emeralds. Perhaps Oz will help you.”\n\n“Where is this city?” asked Dorothy.\n\n“It is exactly in the center of the country, and is ruled by Oz, the Great Wizard I told you of.”\n\n“Is he a good man?” inquired the girl anxiously.\n\n“He is a good Wizard. Whether he is a man or not I cannot tell, for I have never seen him.”\n\n“How can I get there?” asked Dorothy.\n\n“You must walk. It is a long journey, through a country that is sometimes pleasant and sometimes dark and terrible. However, I will use all the magic arts I know of to keep you from harm.”\n\n“Won’t you go with me?” pleaded the girl, who had begun to look upon the little old woman as her only friend.\n\n“No, I cannot do that,” she replied, “but I will give you my kiss, and no one will dare injure a person who has been kissed by the Witch of the North.”\n\nShe came close to Dorothy and kissed her gently on the forehead. Where her lips touched the girl they left a round, shining mark, as Dorothy found out soon after.\n\n“The road to the City of Emeralds is paved with yellow brick,” said the Witch, “so you cannot miss it. When you get to Oz do not be afraid of him, but tell your story and ask him to help you. Good-bye, my dear.”\n\nThe three Munchkins bowed low to her and wished her a pleasant journey, after which they walked away through the trees. The Witch gave Dorothy a friendly little nod, whirled around on her left heel three times, and straightway disappeared, much to the surprise of little Toto, who barked after her loudly enough when she had gone, because he had been afraid even to growl while she stood by.\n\nBut Dorothy, knowing her to be a witch, had expected her to disappear in just that way, and was not surprised in the least.\n\nChapter III How Dorothy Saved the Scarecrow\n\nWhen Dorothy was left alone she began to feel hungry. So she went to the cupboard and cut herself some bread, which she spread with butter. She gave some to Toto, and taking a pail from the shelf she carried it down to the little brook and filled it with clear, sparkling water. Toto ran over to the trees and began to bark at the birds sitting there. Dorothy went to get him, and saw such delicious fruit hanging from the branches that she gathered some of it, finding it just what she wanted to help out her breakfast.\n\nThen she went back to the house, and having helped herself and Toto to a good drink of the cool, clear water, she set about making ready for the journey to the City of Emeralds.\n\nDorothy had only one other dress, but that happened to be clean and was hanging on a peg beside her bed. It was gingham, with checks of white and blue; and although the blue was somewhat faded with many washings, it was still a pretty frock. The girl washed herself carefully, dressed herself in the clean gingham, and tied her pink sunbonnet on her head. She took a little basket and filled it with bread from the cupboard, laying a white cloth over the top. Then she looked down at her feet and noticed how old and worn her shoes were.\n\n“They surely will never do for a long journey, Toto,” she said. And Toto looked up into her face with his little black eyes and wagged his tail to show he knew what she meant.\n\nAt that moment Dorothy saw lying on the table the silver shoes that had belonged to the Witch of the East.\n\n“I wonder if they will fit me,” she said to Toto. “They would be just the thing to take a long walk in, for they could not wear out.”\n\nShe took off her old leather shoes and tried on the silver ones,",
+  "sentences": [
+   {
+    "text": "The Project Gutenberg eBook of The Wonderful Wizard of Oz",
+    "speak": "The Project Gutenberg eBook of The Wonderful Wizard of Oz",
+    "start": 0,
+    "end": 57,
+    "block": 0,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "Title : The Wonderful Wizard of Oz",
+    "speak": "Title : The Wonderful Wizard of Oz",
+    "start": 59,
+    "end": 93,
+    "block": 1,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "Author : L. Frank Baum",
+    "speak": "Author : L. Frank Baum",
+    "start": 95,
+    "end": 117,
+    "block": 2,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "Release date : February 1, 1993 [eBook #55] Most recently updated: December 29, 2024",
+    "speak": "Release date : February 1, 1993 [eBook #55] Most recently updated: December 29, 2024",
+    "start": 119,
+    "end": 203,
+    "block": 3,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Language : English",
+    "speak": "Language : English",
+    "start": 205,
+    "end": 223,
+    "block": 4,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "Other information and formats : www.gutenberg.org/ebooks/55",
+    "speak": "Other information and formats : www.gutenberg.org/ebooks/55",
+    "start": 225,
+    "end": 284,
+    "block": 5,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "The Wonderful Wizard of Oz",
+    "speak": "The Wonderful Wizard of Oz",
+    "start": 286,
+    "end": 312,
+    "block": 6,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "by L. Frank Baum",
+    "speak": "by L. Frank Baum",
+    "start": 314,
+    "end": 330,
+    "block": 7,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "This book is dedicated to my good friend & comrade My Wife L.F.B.",
+    "speak": "This book is dedicated to my good friend and comrade My Wife L.F.B.",
+    "start": 332,
+    "end": 397,
+    "block": 8,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Contents",
+    "speak": "Contents",
+    "start": 399,
+    "end": 407,
+    "block": 9,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "Introduction",
+    "speak": "Introduction",
+    "start": 409,
+    "end": 421,
+    "block": 10,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "Folklore, legends, myths and fairy tales have followed childhood through the ages, for every healthy youngster has a wholesome and instinctive love for stories fantastic, marvelous and manifestly unreal. The winged fairies of Grimm and Andersen have brought more happiness to childish hearts than all other human creations.",
+    "speak": "Folklore, legends, myths and fairy tales have followed childhood through the ages, for every healthy youngster has a wholesome and instinctive love for stories fantastic, marvelous and manifestly unreal. The winged fairies of Grimm and Andersen have brought more happiness to childish hearts than all other human creations.",
+    "start": 423,
+    "end": 746,
+    "block": 11,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Yet the old time fairy tale, having served for generations, may now be classed as “historical” in the children’s library; for the time has come for a series of newer “wonder tales” in which the stereotyped genie, dwarf and fairy are eliminated, together with all the horrible and blood-curdling incidents devised by their authors to point a fearsome moral to each tale.",
+    "speak": "Yet the old time fairy tale, having served for generations, may now be classed as \"historical\" in the children's library; for the time has come for a series of newer \"wonder tales\" in which the stereotyped genie, dwarf and fairy are eliminated, together with all the horrible and blood-curdling incidents devised by their authors to point a fearsome moral to each tale.",
+    "start": 748,
+    "end": 1117,
+    "block": 12,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Modern education includes morality; therefore the modern child seeks only entertainment in its wonder tales and gladly dispenses with all disagreeable incident.",
+    "speak": "Modern education includes morality; therefore the modern child seeks only entertainment in its wonder tales and gladly dispenses with all disagreeable incident.",
+    "start": 1118,
+    "end": 1278,
+    "block": 12,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Having this thought in mind, the story of “The Wonderful Wizard of Oz” was written solely to please children of today.",
+    "speak": "Having this thought in mind, the story of \"The Wonderful Wizard of Oz\" was written solely to please children of today.",
+    "start": 1280,
+    "end": 1398,
+    "block": 13,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "It aspires to being a modernized fairy tale, in which the wonderment and joy are retained and the heartaches and nightmares are left out.",
+    "speak": "It aspires to being a modernized fairy tale, in which the wonderment and joy are retained and the heartaches and nightmares are left out.",
+    "start": 1399,
+    "end": 1536,
+    "block": 13,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "L. Frank Baum Chicago, April, 1900.",
+    "speak": "L. Frank Baum Chicago, April, 1900.",
+    "start": 1538,
+    "end": 1573,
+    "block": 14,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "The Wonderful Wizard of Oz",
+    "speak": "The Wonderful Wizard of Oz",
+    "start": 1575,
+    "end": 1601,
+    "block": 15,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "Chapter I The Cyclone",
+    "speak": "Chapter I The Cyclone",
+    "start": 1603,
+    "end": 1624,
+    "block": 16,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer’s wife.",
+    "speak": "Dorothy lived in the midst of the great Kansas prairies, with Uncle Henry, who was a farmer, and Aunt Em, who was the farmer's wife.",
+    "start": 1626,
+    "end": 1758,
+    "block": 17,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Their house was small, for the lumber to build it had to be carried by wagon many miles.",
+    "speak": "Their house was small, for the lumber to build it had to be carried by wagon many miles.",
+    "start": 1759,
+    "end": 1847,
+    "block": 17,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "There were four walls, a floor and a roof, which made one room; and this room contained a rusty looking cookstove, a cupboard for the dishes, a table, three or four chairs, and the beds.",
+    "speak": "There were four walls, a floor and a roof, which made one room; and this room contained a rusty looking cookstove, a cupboard for the dishes, a table, three or four chairs, and the beds.",
+    "start": 1848,
+    "end": 2034,
+    "block": 17,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Uncle Henry and Aunt Em had a big bed in one corner, and Dorothy a little bed in another corner.",
+    "speak": "Uncle Henry and Aunt Em had a big bed in one corner, and Dorothy a little bed in another corner.",
+    "start": 2035,
+    "end": 2131,
+    "block": 17,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "There was no garret at all, and no cellar—except a small hole dug in the ground, called a cyclone cellar, where the family could go in case one of those great whirlwinds arose, mighty enough to crush any building in its path.",
+    "speak": "There was no garret at all, and no cellar, except a small hole dug in the ground, called a cyclone cellar, where the family could go in case one of those great whirlwinds arose, mighty enough to crush any building in its path.",
+    "start": 2132,
+    "end": 2357,
+    "block": 17,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "It was reached by a trap door in the middle of the floor, from which a ladder led down into the small, dark hole.",
+    "speak": "It was reached by a trap door in the middle of the floor, from which a ladder led down into the small, dark hole.",
+    "start": 2358,
+    "end": 2471,
+    "block": 17,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "When Dorothy stood in the doorway and looked around, she could see nothing but the great gray prairie on every side.",
+    "speak": "When Dorothy stood in the doorway and looked around, she could see nothing but the great gray prairie on every side.",
+    "start": 2473,
+    "end": 2589,
+    "block": 18,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Not a tree nor a house broke the broad sweep of flat country that reached to the edge of the sky in all directions.",
+    "speak": "Not a tree nor a house broke the broad sweep of flat country that reached to the edge of the sky in all directions.",
+    "start": 2590,
+    "end": 2705,
+    "block": 18,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "The sun had baked the plowed land into a gray mass, with little cracks running through it.",
+    "speak": "The sun had baked the plowed land into a gray mass, with little cracks running through it.",
+    "start": 2706,
+    "end": 2796,
+    "block": 18,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Even the grass was not green, for the sun had burned the tops of the long blades until they were the same gray color to be seen everywhere.",
+    "speak": "Even the grass was not green, for the sun had burned the tops of the long blades until they were the same gray color to be seen everywhere.",
+    "start": 2797,
+    "end": 2936,
+    "block": 18,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Once the house had been painted, but the sun blistered the paint and the rains washed it away, and now the house was as dull and gray as everything else.",
+    "speak": "Once the house had been painted, but the sun blistered the paint and the rains washed it away, and now the house was as dull and gray as everything else.",
+    "start": 2937,
+    "end": 3090,
+    "block": 18,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "When Aunt Em came there to live she was a young, pretty wife.",
+    "speak": "When Aunt Em came there to live she was a young, pretty wife.",
+    "start": 3092,
+    "end": 3153,
+    "block": 19,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "The sun and wind had changed her, too.",
+    "speak": "The sun and wind had changed her, too.",
+    "start": 3154,
+    "end": 3192,
+    "block": 19,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "They had taken the sparkle from her eyes and left them a sober gray; they had taken the red from her cheeks and lips, and they were gray also.",
+    "speak": "They had taken the sparkle from her eyes and left them a sober gray; they had taken the red from her cheeks and lips, and they were gray also.",
+    "start": 3193,
+    "end": 3335,
+    "block": 19,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "She was thin and gaunt, and never smiled now.",
+    "speak": "She was thin and gaunt, and never smiled now.",
+    "start": 3336,
+    "end": 3381,
+    "block": 19,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "When Dorothy, who was an orphan, first came to her, Aunt Em had been so startled by the child’s laughter that she would scream and press her hand upon her heart whenever Dorothy’s merry voice reached her ears; and she still looked at the little girl with wonder that she could find anything to laugh at.",
+    "speak": "When Dorothy, who was an orphan, first came to her, Aunt Em had been so startled by the child's laughter that she would scream and press her hand upon her heart whenever Dorothy's merry voice reached her ears; and she still looked at the little girl with wonder that she could find anything to laugh at.",
+    "start": 3382,
+    "end": 3685,
+    "block": 19,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Uncle Henry never laughed.",
+    "speak": "Uncle Henry never laughed.",
+    "start": 3687,
+    "end": 3713,
+    "block": 20,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "He worked hard from morning till night and did not know what joy was.",
+    "speak": "He worked hard from morning till night and did not know what joy was.",
+    "start": 3714,
+    "end": 3783,
+    "block": 20,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "He was gray also, from his long beard to his rough boots, and he looked stern and solemn, and rarely spoke.",
+    "speak": "He was gray also, from his long beard to his rough boots, and he looked stern and solemn, and rarely spoke.",
+    "start": 3784,
+    "end": 3891,
+    "block": 20,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "It was Toto that made Dorothy laugh, and saved her from growing as gray as her other surroundings.",
+    "speak": "It was Toto that made Dorothy laugh, and saved her from growing as gray as her other surroundings.",
+    "start": 3893,
+    "end": 3991,
+    "block": 21,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Toto was not gray; he was a little black dog, with long silky hair and small black eyes that twinkled merrily on either side of his funny, wee nose.",
+    "speak": "Toto was not gray; he was a little black dog, with long silky hair and small black eyes that twinkled merrily on either side of his funny, wee nose.",
+    "start": 3992,
+    "end": 4140,
+    "block": 21,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Toto played all day long, and Dorothy played with him, and loved him dearly.",
+    "speak": "Toto played all day long, and Dorothy played with him, and loved him dearly.",
+    "start": 4141,
+    "end": 4217,
+    "block": 21,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Today, however, they were not playing.",
+    "speak": "Today, however, they were not playing.",
+    "start": 4219,
+    "end": 4257,
+    "block": 22,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Uncle Henry sat upon the doorstep and looked anxiously at the sky, which was even grayer than usual. Dorothy stood in the door with Toto in her arms, and looked at the sky too.",
+    "speak": "Uncle Henry sat upon the doorstep and looked anxiously at the sky, which was even grayer than usual. Dorothy stood in the door with Toto in her arms, and looked at the sky too.",
+    "start": 4258,
+    "end": 4434,
+    "block": 22,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Aunt Em was washing the dishes.",
+    "speak": "Aunt Em was washing the dishes.",
+    "start": 4435,
+    "end": 4466,
+    "block": 22,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "From the far north they heard a low wail of the wind, and Uncle Henry and Dorothy could see where the long grass bowed in waves before the coming storm.",
+    "speak": "From the far north they heard a low wail of the wind, and Uncle Henry and Dorothy could see where the long grass bowed in waves before the coming storm.",
+    "start": 4468,
+    "end": 4620,
+    "block": 23,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "There now came a sharp whistling in the air from the south, and as they turned their eyes that way they saw ripples in the grass coming from that direction also.",
+    "speak": "There now came a sharp whistling in the air from the south, and as they turned their eyes that way they saw ripples in the grass coming from that direction also.",
+    "start": 4621,
+    "end": 4782,
+    "block": 23,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Suddenly Uncle Henry stood up.",
+    "speak": "Suddenly Uncle Henry stood up.",
+    "start": 4784,
+    "end": 4814,
+    "block": 24,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“There’s a cyclone coming, Em,” he called to his wife.",
+    "speak": "\"There's a cyclone coming, Em,\" he called to his wife.",
+    "start": 4816,
+    "end": 4870,
+    "block": 25,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "“I’ll go look after the stock.",
+    "speak": "\"I'll go look after the stock.",
+    "start": 4871,
+    "end": 4901,
+    "block": 25,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Then he ran toward the sheds where the cows and horses were kept.",
+    "speak": "Then he ran toward the sheds where the cows and horses were kept.",
+    "start": 4902,
+    "end": 4967,
+    "block": 25,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Aunt Em dropped her work and came to the door.",
+    "speak": "Aunt Em dropped her work and came to the door.",
+    "start": 4969,
+    "end": 5015,
+    "block": 26,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "One glance told her of the danger close at hand.",
+    "speak": "One glance told her of the danger close at hand.",
+    "start": 5016,
+    "end": 5064,
+    "block": 26,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Quick, Dorothy!” she screamed.",
+    "speak": "\"Quick, Dorothy!\" she screamed.",
+    "start": 5066,
+    "end": 5097,
+    "block": 27,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "“Run for the cellar!”",
+    "speak": "\"Run for the cellar!\"",
+    "start": 5098,
+    "end": 5119,
+    "block": 27,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Toto jumped out of Dorothy’s arms and hid under the bed, and the girl started to get him.",
+    "speak": "Toto jumped out of Dorothy's arms and hid under the bed, and the girl started to get him.",
+    "start": 5121,
+    "end": 5210,
+    "block": 28,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Aunt Em, badly frightened, threw open the trap door in the floor and climbed down the ladder into the small, dark hole.",
+    "speak": "Aunt Em, badly frightened, threw open the trap door in the floor and climbed down the ladder into the small, dark hole.",
+    "start": 5211,
+    "end": 5330,
+    "block": 28,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Dorothy caught Toto at last and started to follow her aunt.",
+    "speak": "Dorothy caught Toto at last and started to follow her aunt.",
+    "start": 5331,
+    "end": 5390,
+    "block": 28,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "When she was halfway across the room there came a great shriek from the wind, and the house shook so hard that she lost her footing and sat down suddenly upon the floor.",
+    "speak": "When she was halfway across the room there came a great shriek from the wind, and the house shook so hard that she lost her footing and sat down suddenly upon the floor.",
+    "start": 5391,
+    "end": 5560,
+    "block": 28,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Then a strange thing happened.",
+    "speak": "Then a strange thing happened.",
+    "start": 5562,
+    "end": 5592,
+    "block": 29,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "The house whirled around two or three times and rose slowly through the air.",
+    "speak": "The house whirled around two or three times and rose slowly through the air.",
+    "start": 5594,
+    "end": 5670,
+    "block": 30,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Dorothy felt as if she were going up in a balloon.",
+    "speak": "Dorothy felt as if she were going up in a balloon.",
+    "start": 5671,
+    "end": 5721,
+    "block": 30,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "The north and south winds met where the house stood, and made it the exact center of the cyclone.",
+    "speak": "The north and south winds met where the house stood, and made it the exact center of the cyclone.",
+    "start": 5723,
+    "end": 5820,
+    "block": 31,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "In the middle of a cyclone the air is generally still, but the great pressure of the wind on every side of the house raised it up higher and higher, until it was at the very top of the cyclone; and there it remained and was carried miles and miles away as easily as you could carry a feather.",
+    "speak": "In the middle of a cyclone the air is generally still, but the great pressure of the wind on every side of the house raised it up higher and higher, until it was at the very top of the cyclone; and there it remained and was carried miles and miles away as easily as you could carry a feather.",
+    "start": 5821,
+    "end": 6113,
+    "block": 31,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "It was very dark, and the wind howled horribly around her, but Dorothy found she was riding quite easily.",
+    "speak": "It was very dark, and the wind howled horribly around her, but Dorothy found she was riding quite easily.",
+    "start": 6115,
+    "end": 6220,
+    "block": 32,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "After the first few whirls around, and one other time when the house tipped badly, she felt as if she were being rocked gently, like a baby in a cradle.",
+    "speak": "After the first few whirls around, and one other time when the house tipped badly, she felt as if she were being rocked gently, like a baby in a cradle.",
+    "start": 6221,
+    "end": 6373,
+    "block": 32,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Toto did not like it.",
+    "speak": "Toto did not like it.",
+    "start": 6375,
+    "end": 6396,
+    "block": 33,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "He ran about the room, now here, now there, barking loudly; but Dorothy sat quite still on the floor and waited to see what would happen.",
+    "speak": "He ran about the room, now here, now there, barking loudly; but Dorothy sat quite still on the floor and waited to see what would happen.",
+    "start": 6397,
+    "end": 6534,
+    "block": 33,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Once Toto got too near the open trap door, and fell in; and at first the little girl thought she had lost him.",
+    "speak": "Once Toto got too near the open trap door, and fell in; and at first the little girl thought she had lost him.",
+    "start": 6536,
+    "end": 6646,
+    "block": 34,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "But soon she saw one of his ears sticking up through the hole, for the strong pressure of the air was keeping him up so that he could not fall.",
+    "speak": "But soon she saw one of his ears sticking up through the hole, for the strong pressure of the air was keeping him up so that he could not fall.",
+    "start": 6647,
+    "end": 6790,
+    "block": 34,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "She crept to the hole, caught Toto by the ear, and dragged him into the room again, afterward closing the trap door so that no more accidents could happen.",
+    "speak": "She crept to the hole, caught Toto by the ear, and dragged him into the room again, afterward closing the trap door so that no more accidents could happen.",
+    "start": 6791,
+    "end": 6946,
+    "block": 34,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Hour after hour passed away, and slowly Dorothy got over her fright; but she felt quite lonely, and the wind shrieked so loudly all about her that she nearly became deaf.",
+    "speak": "Hour after hour passed away, and slowly Dorothy got over her fright; but she felt quite lonely, and the wind shrieked so loudly all about her that she nearly became deaf.",
+    "start": 6948,
+    "end": 7118,
+    "block": 35,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "At first she had wondered if she would be dashed to pieces when the house fell again; but as the hours passed and nothing terrible happened, she stopped worrying and resolved to wait calmly and see what the future would bring.",
+    "speak": "At first she had wondered if she would be dashed to pieces when the house fell again; but as the hours passed and nothing terrible happened, she stopped worrying and resolved to wait calmly and see what the future would bring.",
+    "start": 7119,
+    "end": 7345,
+    "block": 35,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "At last she crawled over the swaying floor to her bed, and lay down upon it; and Toto followed and lay down beside her.",
+    "speak": "At last she crawled over the swaying floor to her bed, and lay down upon it; and Toto followed and lay down beside her.",
+    "start": 7346,
+    "end": 7465,
+    "block": 35,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "In spite of the swaying of the house and the wailing of the wind, Dorothy soon closed her eyes and fell fast asleep.",
+    "speak": "In spite of the swaying of the house and the wailing of the wind, Dorothy soon closed her eyes and fell fast asleep.",
+    "start": 7467,
+    "end": 7583,
+    "block": 36,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Chapter II The Council with the Munchkins",
+    "speak": "Chapter II The Council with the Munchkins",
+    "start": 7585,
+    "end": 7626,
+    "block": 37,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "She was awakened by a shock, so sudden and severe that if Dorothy had not been lying on the soft bed she might have been hurt.",
+    "speak": "She was awakened by a shock, so sudden and severe that if Dorothy had not been lying on the soft bed she might have been hurt.",
+    "start": 7628,
+    "end": 7754,
+    "block": 38,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "As it was, the jar made her catch her breath and wonder what had happened; and Toto put his cold little nose into her face and whined dismally.",
+    "speak": "As it was, the jar made her catch her breath and wonder what had happened; and Toto put his cold little nose into her face and whined dismally.",
+    "start": 7755,
+    "end": 7898,
+    "block": 38,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Dorothy sat up and noticed that the house was not moving; nor was it dark, for the bright sunshine came in at the window, flooding the little room.",
+    "speak": "Dorothy sat up and noticed that the house was not moving; nor was it dark, for the bright sunshine came in at the window, flooding the little room.",
+    "start": 7899,
+    "end": 8046,
+    "block": 38,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "She sprang from her bed and with Toto at her heels ran and opened the door.",
+    "speak": "She sprang from her bed and with Toto at her heels ran and opened the door.",
+    "start": 8047,
+    "end": 8122,
+    "block": 38,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "The little girl gave a cry of amazement and looked about her, her eyes growing bigger and bigger at the wonderful sights she saw.",
+    "speak": "The little girl gave a cry of amazement and looked about her, her eyes growing bigger and bigger at the wonderful sights she saw.",
+    "start": 8124,
+    "end": 8253,
+    "block": 39,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "The cyclone had set the house down very gently—for a cyclone—in the midst of a country of marvelous beauty.",
+    "speak": "The cyclone had set the house down very gently, for a cyclone, in the midst of a country of marvelous beauty.",
+    "start": 8255,
+    "end": 8362,
+    "block": 40,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "There were lovely patches of greensward all about, with stately trees bearing rich and luscious fruits.",
+    "speak": "There were lovely patches of greensward all about, with stately trees bearing rich and luscious fruits.",
+    "start": 8363,
+    "end": 8466,
+    "block": 40,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Banks of gorgeous flowers were on every hand, and birds with rare and brilliant plumage sang and fluttered in the trees and bushes.",
+    "speak": "Banks of gorgeous flowers were on every hand, and birds with rare and brilliant plumage sang and fluttered in the trees and bushes.",
+    "start": 8467,
+    "end": 8598,
+    "block": 40,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "A little way off was a small brook, rushing and sparkling along between green banks, and murmuring in a voice very grateful to a little girl who had lived so long on the dry, gray prairies.",
+    "speak": "A little way off was a small brook, rushing and sparkling along between green banks, and murmuring in a voice very grateful to a little girl who had lived so long on the dry, gray prairies.",
+    "start": 8599,
+    "end": 8788,
+    "block": 40,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "While she stood looking eagerly at the strange and beautiful sights, she noticed coming toward her a group of the queerest people she had ever seen.",
+    "speak": "While she stood looking eagerly at the strange and beautiful sights, she noticed coming toward her a group of the queerest people she had ever seen.",
+    "start": 8790,
+    "end": 8938,
+    "block": 41,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "They were not as big as the grown folk she had always been used to; but neither were they very small.",
+    "speak": "They were not as big as the grown folk she had always been used to; but neither were they very small.",
+    "start": 8939,
+    "end": 9040,
+    "block": 41,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "In fact, they seemed about as tall as Dorothy, who was a well-grown child for her age, although they were, so far as looks go, many years older.",
+    "speak": "In fact, they seemed about as tall as Dorothy, who was a well-grown child for her age, although they were, so far as looks go, many years older.",
+    "start": 9041,
+    "end": 9185,
+    "block": 41,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Three were men and one a woman, and all were oddly dressed.",
+    "speak": "Three were men and one a woman, and all were oddly dressed.",
+    "start": 9187,
+    "end": 9246,
+    "block": 42,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "They wore round hats that rose to a small point a foot above their heads, with little bells around the brims that tinkled sweetly as they moved.",
+    "speak": "They wore round hats that rose to a small point a foot above their heads, with little bells around the brims that tinkled sweetly as they moved.",
+    "start": 9247,
+    "end": 9391,
+    "block": 42,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "The hats of the men were blue; the little woman’s hat was white, and she wore a white gown that hung in pleats from her shoulders.",
+    "speak": "The hats of the men were blue; the little woman's hat was white, and she wore a white gown that hung in pleats from her shoulders.",
+    "start": 9392,
+    "end": 9522,
+    "block": 42,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Over it were sprinkled little stars that glistened in the sun like diamonds.",
+    "speak": "Over it were sprinkled little stars that glistened in the sun like diamonds.",
+    "start": 9523,
+    "end": 9599,
+    "block": 42,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "The men were dressed in blue, of the same shade as their hats, and wore well-polished boots with a deep roll of blue at the tops.",
+    "speak": "The men were dressed in blue, of the same shade as their hats, and wore well-polished boots with a deep roll of blue at the tops.",
+    "start": 9600,
+    "end": 9729,
+    "block": 42,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "The men, Dorothy thought, were about as old as Uncle Henry, for two of them had beards.",
+    "speak": "The men, Dorothy thought, were about as old as Uncle Henry, for two of them had beards.",
+    "start": 9730,
+    "end": 9817,
+    "block": 42,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "But the little woman was doubtless much older.",
+    "speak": "But the little woman was doubtless much older.",
+    "start": 9818,
+    "end": 9864,
+    "block": 42,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Her face was covered with wrinkles, her hair was nearly white, and she walked rather stiffly.",
+    "speak": "Her face was covered with wrinkles, her hair was nearly white, and she walked rather stiffly.",
+    "start": 9865,
+    "end": 9958,
+    "block": 42,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "When these people drew near the house where Dorothy was standing in the doorway, they paused and whispered among themselves, as if afraid to come farther.",
+    "speak": "When these people drew near the house where Dorothy was standing in the doorway, they paused and whispered among themselves, as if afraid to come farther.",
+    "start": 9960,
+    "end": 10114,
+    "block": 43,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "But the little old woman walked up to Dorothy, made a low bow and said, in a sweet voice:",
+    "speak": "But the little old woman walked up to Dorothy, made a low bow and said, in a sweet voice:",
+    "start": 10115,
+    "end": 10204,
+    "block": 43,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“You are welcome, most noble Sorceress, to the land of the Munchkins.",
+    "speak": "\"You are welcome, most noble Sorceress, to the land of the Munchkins.",
+    "start": 10206,
+    "end": 10275,
+    "block": 44,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "We are so grateful to you for having killed the Wicked Witch of the East, and for setting our people free from bondage.”",
+    "speak": "We are so grateful to you for having killed the Wicked Witch of the East, and for setting our people free from bondage.\"",
+    "start": 10276,
+    "end": 10396,
+    "block": 44,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Dorothy listened to this speech with wonder.",
+    "speak": "Dorothy listened to this speech with wonder.",
+    "start": 10398,
+    "end": 10442,
+    "block": 45,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "What could the little woman possibly mean by calling her a sorceress, and saying she had killed the Wicked Witch of the East?",
+    "speak": "What could the little woman possibly mean by calling her a sorceress, and saying she had killed the Wicked Witch of the East?",
+    "start": 10443,
+    "end": 10568,
+    "block": 45,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Dorothy was an innocent, harmless little girl, who had been carried by a cyclone many miles from home; and she had never killed anything in all her life.",
+    "speak": "Dorothy was an innocent, harmless little girl, who had been carried by a cyclone many miles from home; and she had never killed anything in all her life.",
+    "start": 10569,
+    "end": 10722,
+    "block": 45,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "But the little woman evidently expected her to answer; so Dorothy said, with hesitation, “You are very kind, but there must be some mistake.",
+    "speak": "But the little woman evidently expected her to answer; so Dorothy said, with hesitation, \"You are very kind, but there must be some mistake.",
+    "start": 10724,
+    "end": 10864,
+    "block": 46,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "I have not killed anything.”",
+    "speak": "I have not killed anything.\"",
+    "start": 10865,
+    "end": 10893,
+    "block": 46,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Your house did, anyway,” replied the little old woman, with a laugh, “and that is the same thing.",
+    "speak": "\"Your house did, anyway,\" replied the little old woman, with a laugh, \"and that is the same thing.",
+    "start": 10895,
+    "end": 10993,
+    "block": 47,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "See!” she continued, pointing to the corner of the house.",
+    "speak": "See!\" she continued, pointing to the corner of the house.",
+    "start": 10994,
+    "end": 11051,
+    "block": 47,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "“There are her two feet, still sticking out from under a block of wood.”",
+    "speak": "\"There are her two feet, still sticking out from under a block of wood.\"",
+    "start": 11052,
+    "end": 11124,
+    "block": 47,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Dorothy looked, and gave a little cry of fright.",
+    "speak": "Dorothy looked, and gave a little cry of fright.",
+    "start": 11126,
+    "end": 11174,
+    "block": 48,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "There, indeed, just under the corner of the great beam the house rested on, two feet were sticking out, shod in silver shoes with pointed toes.",
+    "speak": "There, indeed, just under the corner of the great beam the house rested on, two feet were sticking out, shod in silver shoes with pointed toes.",
+    "start": 11175,
+    "end": 11318,
+    "block": 48,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Oh, dear!",
+    "speak": "\"Oh, dear!",
+    "start": 11320,
+    "end": 11330,
+    "block": 49,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Oh, dear!” cried Dorothy, clasping her hands together in dismay.",
+    "speak": "Oh, dear!\" cried Dorothy, clasping her hands together in dismay.",
+    "start": 11331,
+    "end": 11395,
+    "block": 49,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "“The house must have fallen on her.",
+    "speak": "\"The house must have fallen on her.",
+    "start": 11396,
+    "end": 11431,
+    "block": 49,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Whatever shall we do?”",
+    "speak": "Whatever shall we do?\"",
+    "start": 11432,
+    "end": 11454,
+    "block": 49,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“There is nothing to be done,” said the little woman calmly.",
+    "speak": "\"There is nothing to be done,\" said the little woman calmly.",
+    "start": 11456,
+    "end": 11516,
+    "block": 50,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“But who was she?” asked Dorothy.",
+    "speak": "\"But who was she?\" asked Dorothy.",
+    "start": 11518,
+    "end": 11551,
+    "block": 51,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“She was the Wicked Witch of the East, as I said,” answered the little woman.",
+    "speak": "\"She was the Wicked Witch of the East, as I said,\" answered the little woman.",
+    "start": 11553,
+    "end": 11630,
+    "block": 52,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "“She has held all the Munchkins in bondage for many years, making them slave for her night and day.",
+    "speak": "\"She has held all the Munchkins in bondage for many years, making them slave for her night and day.",
+    "start": 11631,
+    "end": 11730,
+    "block": 52,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Now they are all set free, and are grateful to you for the favor.”",
+    "speak": "Now they are all set free, and are grateful to you for the favor.\"",
+    "start": 11731,
+    "end": 11797,
+    "block": 52,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Who are the Munchkins?” inquired Dorothy.",
+    "speak": "\"Who are the Munchkins?\" inquired Dorothy.",
+    "start": 11799,
+    "end": 11841,
+    "block": 53,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“They are the people who live in this land of the East where the Wicked Witch ruled.”",
+    "speak": "\"They are the people who live in this land of the East where the Wicked Witch ruled.\"",
+    "start": 11843,
+    "end": 11928,
+    "block": 54,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Are you a Munchkin?” asked Dorothy.",
+    "speak": "\"Are you a Munchkin?\" asked Dorothy.",
+    "start": 11930,
+    "end": 11966,
+    "block": 55,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“No, but I am their friend, although I live in the land of the North.",
+    "speak": "\"No, but I am their friend, although I live in the land of the North.",
+    "start": 11968,
+    "end": 12037,
+    "block": 56,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "When they saw the Witch of the East was dead the Munchkins sent a swift messenger to me, and I came at once.",
+    "speak": "When they saw the Witch of the East was dead the Munchkins sent a swift messenger to me, and I came at once.",
+    "start": 12038,
+    "end": 12146,
+    "block": 56,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "I am the Witch of the North.”",
+    "speak": "I am the Witch of the North.\"",
+    "start": 12147,
+    "end": 12176,
+    "block": 56,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Oh, gracious!” cried Dorothy.",
+    "speak": "\"Oh, gracious!\" cried Dorothy.",
+    "start": 12178,
+    "end": 12208,
+    "block": 57,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "“Are you a real witch?”",
+    "speak": "\"Are you a real witch?\"",
+    "start": 12209,
+    "end": 12232,
+    "block": 57,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Yes, indeed,” answered the little woman.",
+    "speak": "\"Yes, indeed,\" answered the little woman.",
+    "start": 12234,
+    "end": 12275,
+    "block": 58,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "“But I am a good witch, and the people love me.",
+    "speak": "\"But I am a good witch, and the people love me.",
+    "start": 12276,
+    "end": 12323,
+    "block": 58,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "I am not as powerful as the Wicked Witch was who ruled here, or I should have set the people free myself.”",
+    "speak": "I am not as powerful as the Wicked Witch was who ruled here, or I should have set the people free myself.\"",
+    "start": 12324,
+    "end": 12430,
+    "block": 58,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“But I thought all witches were wicked,” said the girl, who was half frightened at facing a real witch.",
+    "speak": "\"But I thought all witches were wicked,\" said the girl, who was half frightened at facing a real witch.",
+    "start": 12432,
+    "end": 12535,
+    "block": 59,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Oh, no, that is a great mistake.",
+    "speak": "\"Oh, no, that is a great mistake.",
+    "start": 12537,
+    "end": 12570,
+    "block": 60,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "There were only four witches in all the Land of Oz, and two of them, those who live in the North and the South, are good witches.",
+    "speak": "There were only four witches in all the Land of Oz, and two of them, those who live in the North and the South, are good witches.",
+    "start": 12571,
+    "end": 12700,
+    "block": 60,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "I know this is true, for I am one of them myself, and cannot be mistaken.",
+    "speak": "I know this is true, for I am one of them myself, and cannot be mistaken.",
+    "start": 12701,
+    "end": 12774,
+    "block": 60,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Those who dwelt in the East and the West were, indeed, wicked witches; but now that you have killed one of them, there is but one Wicked Witch in all the Land of Oz—the one who lives in the West.”",
+    "speak": "Those who dwelt in the East and the West were, indeed, wicked witches; but now that you have killed one of them, there is but one Wicked Witch in all the Land of Oz, the one who lives in the West.\"",
+    "start": 12775,
+    "end": 12971,
+    "block": 60,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“But,” said Dorothy, after a moment’s thought, “Aunt Em has told me that the witches were all dead—years and years ago.”",
+    "speak": "\"But,\" said Dorothy, after a moment's thought, \"Aunt Em has told me that the witches were all dead, years and years ago.\"",
+    "start": 12973,
+    "end": 13093,
+    "block": 61,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Who is Aunt Em?” inquired the little old woman.",
+    "speak": "\"Who is Aunt Em?\" inquired the little old woman.",
+    "start": 13095,
+    "end": 13143,
+    "block": 62,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“She is my aunt who lives in Kansas, where I came from.”",
+    "speak": "\"She is my aunt who lives in Kansas, where I came from.\"",
+    "start": 13145,
+    "end": 13201,
+    "block": 63,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "The Witch of the North seemed to think for a time, with her head bowed and her eyes upon the ground.",
+    "speak": "The Witch of the North seemed to think for a time, with her head bowed and her eyes upon the ground.",
+    "start": 13203,
+    "end": 13303,
+    "block": 64,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Then she looked up and said, “I do not know where Kansas is, for I have never heard that country mentioned before.",
+    "speak": "Then she looked up and said, \"I do not know where Kansas is, for I have never heard that country mentioned before.",
+    "start": 13304,
+    "end": 13418,
+    "block": 64,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "But tell me, is it a civilized country?”",
+    "speak": "But tell me, is it a civilized country?\"",
+    "start": 13419,
+    "end": 13459,
+    "block": 64,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Oh, yes,” replied Dorothy.",
+    "speak": "\"Oh, yes,\" replied Dorothy.",
+    "start": 13461,
+    "end": 13488,
+    "block": 65,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Then that accounts for it.",
+    "speak": "\"Then that accounts for it.",
+    "start": 13490,
+    "end": 13517,
+    "block": 66,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "In the civilized countries I believe there are no witches left, nor wizards, nor sorceresses, nor magicians.",
+    "speak": "In the civilized countries I believe there are no witches left, nor wizards, nor sorceresses, nor magicians.",
+    "start": 13518,
+    "end": 13626,
+    "block": 66,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "But, you see, the Land of Oz has never been civilized, for we are cut off from all the rest of the world.",
+    "speak": "But, you see, the Land of Oz has never been civilized, for we are cut off from all the rest of the world.",
+    "start": 13627,
+    "end": 13732,
+    "block": 66,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Therefore we still have witches and wizards amongst us.”",
+    "speak": "Therefore we still have witches and wizards amongst us.\"",
+    "start": 13733,
+    "end": 13789,
+    "block": 66,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Who are the wizards?” asked Dorothy.",
+    "speak": "\"Who are the wizards?\" asked Dorothy.",
+    "start": 13791,
+    "end": 13828,
+    "block": 67,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Oz himself is the Great Wizard,” answered the Witch, sinking her voice to a whisper.",
+    "speak": "\"Oz himself is the Great Wizard,\" answered the Witch, sinking her voice to a whisper.",
+    "start": 13830,
+    "end": 13915,
+    "block": 68,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "“He is more powerful than all the rest of us together.",
+    "speak": "\"He is more powerful than all the rest of us together.",
+    "start": 13916,
+    "end": 13970,
+    "block": 68,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "He lives in the City of Emeralds.”",
+    "speak": "He lives in the City of Emeralds.\"",
+    "start": 13971,
+    "end": 14005,
+    "block": 68,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Dorothy was going to ask another question, but just then the Munchkins, who had been standing silently by, gave a loud shout and pointed to the corner of the house where the Wicked Witch had been lying.",
+    "speak": "Dorothy was going to ask another question, but just then the Munchkins, who had been standing silently by, gave a loud shout and pointed to the corner of the house where the Wicked Witch had been lying.",
+    "start": 14007,
+    "end": 14209,
+    "block": 69,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“What is it?” asked the little old woman, and looked, and began to laugh.",
+    "speak": "\"What is it?\" asked the little old woman, and looked, and began to laugh.",
+    "start": 14211,
+    "end": 14284,
+    "block": 70,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "The feet of the dead Witch had disappeared entirely, and nothing was left but the silver shoes.",
+    "speak": "The feet of the dead Witch had disappeared entirely, and nothing was left but the silver shoes.",
+    "start": 14285,
+    "end": 14380,
+    "block": 70,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“She was so old,” explained the Witch of the North, “that she dried up quickly in the sun.",
+    "speak": "\"She was so old,\" explained the Witch of the North, \"that she dried up quickly in the sun.",
+    "start": 14382,
+    "end": 14472,
+    "block": 71,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "That is the end of her.",
+    "speak": "That is the end of her.",
+    "start": 14473,
+    "end": 14496,
+    "block": 71,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "But the silver shoes are yours, and you shall have them to wear.",
+    "speak": "But the silver shoes are yours, and you shall have them to wear.",
+    "start": 14497,
+    "end": 14561,
+    "block": 71,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "She reached down and picked up the shoes, and after shaking the dust out of them handed them to Dorothy.",
+    "speak": "She reached down and picked up the shoes, and after shaking the dust out of them handed them to Dorothy.",
+    "start": 14562,
+    "end": 14666,
+    "block": 71,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“The Witch of the East was proud of those silver shoes,” said one of the Munchkins, “and there is some charm connected with them; but what it is we never knew.”",
+    "speak": "\"The Witch of the East was proud of those silver shoes,\" said one of the Munchkins, \"and there is some charm connected with them; but what it is we never knew.\"",
+    "start": 14668,
+    "end": 14828,
+    "block": 72,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Dorothy carried the shoes into the house and placed them on the table.",
+    "speak": "Dorothy carried the shoes into the house and placed them on the table.",
+    "start": 14830,
+    "end": 14900,
+    "block": 73,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Then she came out again to the Munchkins and said:",
+    "speak": "Then she came out again to the Munchkins and said:",
+    "start": 14901,
+    "end": 14951,
+    "block": 73,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“I am anxious to get back to my aunt and uncle, for I am sure they will worry about me.",
+    "speak": "\"I am anxious to get back to my aunt and uncle, for I am sure they will worry about me.",
+    "start": 14953,
+    "end": 15040,
+    "block": 74,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Can you help me find my way?”",
+    "speak": "Can you help me find my way?\"",
+    "start": 15041,
+    "end": 15070,
+    "block": 74,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "The Munchkins and the Witch first looked at one another, and then at Dorothy, and then shook their heads.",
+    "speak": "The Munchkins and the Witch first looked at one another, and then at Dorothy, and then shook their heads.",
+    "start": 15072,
+    "end": 15177,
+    "block": 75,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“At the East, not far from here,” said one, “there is a great desert, and none could live to cross it.”",
+    "speak": "\"At the East, not far from here,\" said one, \"there is a great desert, and none could live to cross it.\"",
+    "start": 15179,
+    "end": 15282,
+    "block": 76,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“It is the same at the South,” said another, “for I have been there and seen it.",
+    "speak": "\"It is the same at the South,\" said another, \"for I have been there and seen it.",
+    "start": 15284,
+    "end": 15364,
+    "block": 77,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "The South is the country of the Quadlings.”",
+    "speak": "The South is the country of the Quadlings.\"",
+    "start": 15365,
+    "end": 15408,
+    "block": 77,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“I am told,” said the third man, “that it is the same at the West. And that country, where the Winkies live, is ruled by the Wicked Witch of the West, who would make you her slave if you passed her way.”",
+    "speak": "\"I am told,\" said the third man, \"that it is the same at the West. And that country, where the Winkies live, is ruled by the Wicked Witch of the West, who would make you her slave if you passed her way.\"",
+    "start": 15410,
+    "end": 15613,
+    "block": 78,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“The North is my home,” said the old lady, “and at its edge is the same great desert that surrounds this Land of Oz.",
+    "speak": "\"The North is my home,\" said the old lady, \"and at its edge is the same great desert that surrounds this Land of Oz.",
+    "start": 15615,
+    "end": 15731,
+    "block": 79,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "I’m afraid, my dear, you will have to live with us.”",
+    "speak": "I'm afraid, my dear, you will have to live with us.\"",
+    "start": 15732,
+    "end": 15784,
+    "block": 79,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Dorothy began to sob at this, for she felt lonely among all these strange people.",
+    "speak": "Dorothy began to sob at this, for she felt lonely among all these strange people.",
+    "start": 15786,
+    "end": 15867,
+    "block": 80,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Her tears seemed to grieve the kind-hearted Munchkins, for they immediately took out their handkerchiefs and began to weep also.",
+    "speak": "Her tears seemed to grieve the kind-hearted Munchkins, for they immediately took out their handkerchiefs and began to weep also.",
+    "start": 15868,
+    "end": 15996,
+    "block": 80,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "As for the little old woman, she took off her cap and balanced the point on the end of her nose, while she counted “One, two, three” in a solemn voice.",
+    "speak": "As for the little old woman, she took off her cap and balanced the point on the end of her nose, while she counted \"One, two, three\" in a solemn voice.",
+    "start": 15997,
+    "end": 16148,
+    "block": 80,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "At once the cap changed to a slate, on which was written in big, white chalk marks:",
+    "speak": "At once the cap changed to a slate, on which was written in big, white chalk marks:",
+    "start": 16149,
+    "end": 16232,
+    "block": 80,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“LET DOROTHY GO TO THE CITY OF EMERALDS”",
+    "speak": "\"LET DOROTHY GO TO THE CITY OF EMERALDS\"",
+    "start": 16234,
+    "end": 16274,
+    "block": 81,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "The little old woman took the slate from her nose, and having read the words on it, asked, “Is your name Dorothy, my dear?”",
+    "speak": "The little old woman took the slate from her nose, and having read the words on it, asked, \"Is your name Dorothy, my dear?\"",
+    "start": 16276,
+    "end": 16399,
+    "block": 82,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Yes,” answered the child, looking up and drying her tears.",
+    "speak": "\"Yes,\" answered the child, looking up and drying her tears.",
+    "start": 16401,
+    "end": 16460,
+    "block": 83,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Then you must go to the City of Emeralds.",
+    "speak": "\"Then you must go to the City of Emeralds.",
+    "start": 16462,
+    "end": 16504,
+    "block": 84,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Perhaps Oz will help you.”",
+    "speak": "Perhaps Oz will help you.\"",
+    "start": 16505,
+    "end": 16531,
+    "block": 84,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Where is this city?” asked Dorothy.",
+    "speak": "\"Where is this city?\" asked Dorothy.",
+    "start": 16533,
+    "end": 16569,
+    "block": 85,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“It is exactly in the center of the country, and is ruled by Oz, the Great Wizard I told you of.”",
+    "speak": "\"It is exactly in the center of the country, and is ruled by Oz, the Great Wizard I told you of.\"",
+    "start": 16571,
+    "end": 16668,
+    "block": 86,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Is he a good man?” inquired the girl anxiously.",
+    "speak": "\"Is he a good man?\" inquired the girl anxiously.",
+    "start": 16670,
+    "end": 16718,
+    "block": 87,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“He is a good Wizard.",
+    "speak": "\"He is a good Wizard.",
+    "start": 16720,
+    "end": 16741,
+    "block": 88,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Whether he is a man or not I cannot tell, for I have never seen him.”",
+    "speak": "Whether he is a man or not I cannot tell, for I have never seen him.\"",
+    "start": 16742,
+    "end": 16811,
+    "block": 88,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“How can I get there?” asked Dorothy.",
+    "speak": "\"How can I get there?\" asked Dorothy.",
+    "start": 16813,
+    "end": 16850,
+    "block": 89,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“You must walk.",
+    "speak": "\"You must walk.",
+    "start": 16852,
+    "end": 16867,
+    "block": 90,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "It is a long journey, through a country that is sometimes pleasant and sometimes dark and terrible.",
+    "speak": "It is a long journey, through a country that is sometimes pleasant and sometimes dark and terrible.",
+    "start": 16868,
+    "end": 16967,
+    "block": 90,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "However, I will use all the magic arts I know of to keep you from harm.”",
+    "speak": "However, I will use all the magic arts I know of to keep you from harm.\"",
+    "start": 16968,
+    "end": 17040,
+    "block": 90,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“Won’t you go with me?” pleaded the girl, who had begun to look upon the little old woman as her only friend.",
+    "speak": "\"Won't you go with me?\" pleaded the girl, who had begun to look upon the little old woman as her only friend.",
+    "start": 17042,
+    "end": 17151,
+    "block": 91,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“No, I cannot do that,” she replied, “but I will give you my kiss, and no one will dare injure a person who has been kissed by the Witch of the North.”",
+    "speak": "\"No, I cannot do that,\" she replied, \"but I will give you my kiss, and no one will dare injure a person who has been kissed by the Witch of the North.\"",
+    "start": 17153,
+    "end": 17304,
+    "block": 92,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "She came close to Dorothy and kissed her gently on the forehead.",
+    "speak": "She came close to Dorothy and kissed her gently on the forehead.",
+    "start": 17306,
+    "end": 17370,
+    "block": 93,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Where her lips touched the girl they left a round, shining mark, as Dorothy found out soon after.",
+    "speak": "Where her lips touched the girl they left a round, shining mark, as Dorothy found out soon after.",
+    "start": 17371,
+    "end": 17468,
+    "block": 93,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“The road to the City of Emeralds is paved with yellow brick,” said the Witch, “so you cannot miss it.",
+    "speak": "\"The road to the City of Emeralds is paved with yellow brick,\" said the Witch, \"so you cannot miss it.",
+    "start": 17470,
+    "end": 17572,
+    "block": 94,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "When you get to Oz do not be afraid of him, but tell your story and ask him to help you.",
+    "speak": "When you get to Oz do not be afraid of him, but tell your story and ask him to help you.",
+    "start": 17573,
+    "end": 17661,
+    "block": 94,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Good-bye, my dear.”",
+    "speak": "Good-bye, my dear.\"",
+    "start": 17662,
+    "end": 17681,
+    "block": 94,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "The three Munchkins bowed low to her and wished her a pleasant journey, after which they walked away through the trees.",
+    "speak": "The three Munchkins bowed low to her and wished her a pleasant journey, after which they walked away through the trees.",
+    "start": 17683,
+    "end": 17802,
+    "block": 95,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "The Witch gave Dorothy a friendly little nod, whirled around on her left heel three times, and straightway disappeared, much to the surprise of little Toto, who barked after her loudly enough when she had gone, because he had been afraid even to growl while she stood by.",
+    "speak": "The Witch gave Dorothy a friendly little nod, whirled around on her left heel three times, and straightway disappeared, much to the surprise of little Toto, who barked after her loudly enough when she had gone, because he had been afraid even to growl while she stood by.",
+    "start": 17803,
+    "end": 18074,
+    "block": 95,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "But Dorothy, knowing her to be a witch, had expected her to disappear in just that way, and was not surprised in the least.",
+    "speak": "But Dorothy, knowing her to be a witch, had expected her to disappear in just that way, and was not surprised in the least.",
+    "start": 18076,
+    "end": 18199,
+    "block": 96,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Chapter III How Dorothy Saved the Scarecrow",
+    "speak": "Chapter III How Dorothy Saved the Scarecrow",
+    "start": 18201,
+    "end": 18244,
+    "block": 97,
+    "is_heading": true,
+    "pause_after": 1.0
+   },
+   {
+    "text": "When Dorothy was left alone she began to feel hungry.",
+    "speak": "When Dorothy was left alone she began to feel hungry.",
+    "start": 18246,
+    "end": 18299,
+    "block": 98,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "So she went to the cupboard and cut herself some bread, which she spread with butter.",
+    "speak": "So she went to the cupboard and cut herself some bread, which she spread with butter.",
+    "start": 18300,
+    "end": 18385,
+    "block": 98,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "She gave some to Toto, and taking a pail from the shelf she carried it down to the little brook and filled it with clear, sparkling water.",
+    "speak": "She gave some to Toto, and taking a pail from the shelf she carried it down to the little brook and filled it with clear, sparkling water.",
+    "start": 18386,
+    "end": 18524,
+    "block": 98,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Toto ran over to the trees and began to bark at the birds sitting there.",
+    "speak": "Toto ran over to the trees and began to bark at the birds sitting there.",
+    "start": 18525,
+    "end": 18597,
+    "block": 98,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Dorothy went to get him, and saw such delicious fruit hanging from the branches that she gathered some of it, finding it just what she wanted to help out her breakfast.",
+    "speak": "Dorothy went to get him, and saw such delicious fruit hanging from the branches that she gathered some of it, finding it just what she wanted to help out her breakfast.",
+    "start": 18598,
+    "end": 18766,
+    "block": 98,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Then she went back to the house, and having helped herself and Toto to a good drink of the cool, clear water, she set about making ready for the journey to the City of Emeralds.",
+    "speak": "Then she went back to the house, and having helped herself and Toto to a good drink of the cool, clear water, she set about making ready for the journey to the City of Emeralds.",
+    "start": 18768,
+    "end": 18945,
+    "block": 99,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "Dorothy had only one other dress, but that happened to be clean and was hanging on a peg beside her bed.",
+    "speak": "Dorothy had only one other dress, but that happened to be clean and was hanging on a peg beside her bed.",
+    "start": 18947,
+    "end": 19051,
+    "block": 100,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "It was gingham, with checks of white and blue; and although the blue was somewhat faded with many washings, it was still a pretty frock.",
+    "speak": "It was gingham, with checks of white and blue; and although the blue was somewhat faded with many washings, it was still a pretty frock.",
+    "start": 19052,
+    "end": 19188,
+    "block": 100,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "The girl washed herself carefully, dressed herself in the clean gingham, and tied her pink sunbonnet on her head.",
+    "speak": "The girl washed herself carefully, dressed herself in the clean gingham, and tied her pink sunbonnet on her head.",
+    "start": 19189,
+    "end": 19302,
+    "block": 100,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "She took a little basket and filled it with bread from the cupboard, laying a white cloth over the top.",
+    "speak": "She took a little basket and filled it with bread from the cupboard, laying a white cloth over the top.",
+    "start": 19303,
+    "end": 19406,
+    "block": 100,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "Then she looked down at her feet and noticed how old and worn her shoes were.",
+    "speak": "Then she looked down at her feet and noticed how old and worn her shoes were.",
+    "start": 19407,
+    "end": 19484,
+    "block": 100,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“They surely will never do for a long journey, Toto,” she said.",
+    "speak": "\"They surely will never do for a long journey, Toto,\" she said.",
+    "start": 19486,
+    "end": 19549,
+    "block": 101,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "And Toto looked up into her face with his little black eyes and wagged his tail to show he knew what she meant.",
+    "speak": "And Toto looked up into her face with his little black eyes and wagged his tail to show he knew what she meant.",
+    "start": 19550,
+    "end": 19661,
+    "block": 101,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "At that moment Dorothy saw lying on the table the silver shoes that had belonged to the Witch of the East.",
+    "speak": "At that moment Dorothy saw lying on the table the silver shoes that had belonged to the Witch of the East.",
+    "start": 19663,
+    "end": 19769,
+    "block": 102,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "“I wonder if they will fit me,” she said to Toto.",
+    "speak": "\"I wonder if they will fit me,\" she said to Toto.",
+    "start": 19771,
+    "end": 19820,
+    "block": 103,
+    "is_heading": false,
+    "pause_after": 0.3
+   },
+   {
+    "text": "“They would be just the thing to take a long walk in, for they could not wear out.”",
+    "speak": "\"They would be just the thing to take a long walk in, for they could not wear out.\"",
+    "start": 19821,
+    "end": 19904,
+    "block": 103,
+    "is_heading": false,
+    "pause_after": 0.75
+   },
+   {
+    "text": "She took off her old leather shoes and tried on the silver ones,",
+    "speak": "She took off her old leather shoes and tried on the silver ones,",
+    "start": 19906,
+    "end": 19970,
+    "block": 104,
+    "is_heading": false,
+    "pause_after": 0.75
+   }
+  ]
+ }
+}
